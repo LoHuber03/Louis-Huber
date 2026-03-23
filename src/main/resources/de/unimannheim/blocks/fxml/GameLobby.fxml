@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+
+<StackPane fx:id="rootPane" maxHeight="Infinity" maxWidth="Infinity" prefHeight="600.0" prefWidth="800.0" styleClass="login-root" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="de.unimannheim.blocks.controller.GameLobbyController">
+   <children>
+      <ImageView fitHeight="${rootPane.height}" fitWidth="${rootPane.width}" pickOnBounds="true" preserveRatio="false">
+         <image>
+            <Image url="@../images/Screen-2.png" />
+         </image>
+      </ImageView>
+      <Region maxHeight="Infinity" maxWidth="Infinity" styleClass="view-overlay" StackPane.alignment="CENTER" />
+      <VBox alignment="CENTER" spacing="0.0" StackPane.alignment="CENTER">
+         <children>
+            <ImageView fitHeight="300.0" fitWidth="620.0" mouseTransparent="true" pickOnBounds="true" preserveRatio="true" viewOrder="-1.0" translateY="-26.0">
+               <image>
+                  <Image url="@../images/AnyBlocks design.png" />
+               </image>
+            </ImageView>
+            <VBox alignment="TOP_CENTER" maxWidth="760.0" minWidth="760.0" prefWidth="760.0" styleClass="joingame-card" translateY="-70.0">
+               <children>
+                  <Label maxWidth="Infinity" styleClass="joingame-title" text="Game Lobby" />
+                  <Label maxWidth="Infinity" styleClass="login-subtitle" text="Lobby: Diamond Arena" />
+                  <HBox alignment="TOP_CENTER" prefHeight="360.0" prefWidth="700.0" spacing="18.0" styleClass="gamelobby-columns">
+                     <children>
+                        <VBox prefWidth="220.0" styleClass="gamelobby-section">
+                           <children>
+                              <Label styleClass="gamelobby-section-title" text="Players" />
+                              <VBox prefHeight="300.0" prefWidth="204.0" styleClass="gamelobby-list" spacing="8.0" VBox.vgrow="ALWAYS">
+                                 <children>
+                                    <HBox alignment="CENTER_LEFT" prefHeight="62.0" prefWidth="204.0" spacing="8.0" styleClass="gamelobby-row">
+                                       <children>
+                                          <ImageView fitHeight="60.0" fitWidth="60.0" pickOnBounds="true" preserveRatio="true">
+                                             <image>
+                                                <Image url="@../images/Ring.png" />
+                                             </image>
+                                          </ImageView>
+                                          <Label prefWidth="112.0" styleClass="gamelobby-player-name" text="Louis" />
+                                          <ImageView fitHeight="22.0" fitWidth="24.0" pickOnBounds="true" preserveRatio="true">
+                                             <image>
+                                                <Image url="@../images/hacken.png" />
+                                             </image>
+                                          </ImageView>
+                                       </children>
+                                    </HBox>
+                                    <HBox alignment="CENTER_LEFT" prefHeight="62.0" prefWidth="204.0" spacing="8.0" styleClass="gamelobby-row">
+                                       <children>
+                                          <ImageView fitHeight="60.0" fitWidth="60.0" pickOnBounds="true" preserveRatio="true">
+                                             <image>
+                                                <Image url="@../images/Ring.png" />
+                                             </image>
+                                          </ImageView>
+                                          <Label prefWidth="112.0" styleClass="gamelobby-player-name" text="Kalo" />
+                                          <ImageView fitHeight="22.0" fitWidth="24.0" pickOnBounds="true" preserveRatio="true">
+                                             <image>
+                                                <Image url="@../images/hacken.png" />
+                                             </image>
+                                          </ImageView>
+                                       </children>
+                                    </HBox>
+                                    <HBox alignment="CENTER_LEFT" prefHeight="62.0" prefWidth="204.0" spacing="8.0" styleClass="gamelobby-row">
+                                       <children>
+                                          <ImageView fitHeight="60.0" fitWidth="60.0" pickOnBounds="true" preserveRatio="true">
+                                             <image>
+                                                <Image url="@../images/Ring.png" />
+                                             </image>
+                                          </ImageView>
+                                          <Label prefWidth="112.0" styleClass="gamelobby-player-name" text="Maya" />
+                                          <ImageView fitHeight="22.0" fitWidth="24.0" pickOnBounds="true" preserveRatio="true">
+                                             <image>
+                                                <Image url="@../images/XSymbole.png" />
+                                             </image>
+                                          </ImageView>
+                                       </children>
+                                    </HBox>
+                                    <HBox alignment="CENTER_LEFT" prefHeight="62.0" prefWidth="204.0" spacing="8.0" styleClass="gamelobby-row">
+                                       <children>
+                                          <ImageView fitHeight="60.0" fitWidth="60.0" pickOnBounds="true" preserveRatio="true">
+                                             <image>
+                                                <Image url="@../images/Ring.png" />
+                                             </image>
+                                          </ImageView>
+                                          <Label prefWidth="112.0" styleClass="gamelobby-player-name" text="Anna" />
+                                          <ImageView fitHeight="22.0" fitWidth="24.0" pickOnBounds="true" preserveRatio="true">
+                                             <image>
+                                                <Image url="@../images/XSymbole.png" />
+                                             </image>
+                                          </ImageView>
+                                       </children>
+                                    </HBox>
+                                 </children>
+                              </VBox>
+                           </children>
+                        </VBox>
+                        <VBox prefWidth="220.0" styleClass="gamelobby-section">
+                           <children>
+                              <Label styleClass="gamelobby-section-title" text="Session Info" />
+                              <VBox prefHeight="300.0" prefWidth="204.0" styleClass="gamelobby-list" spacing="8.0" VBox.vgrow="ALWAYS">
+                                 <children>
+                                    <Label styleClass="gamelobby-info-line" text="Mode: Multiplayer" />
+                                    <Label styleClass="gamelobby-info-line" text="Variant: Classic" />
+                                    <Region prefHeight="8.0" minHeight="8.0" maxHeight="8.0" />
+                                    <Label styleClass="gamelobby-info-line" text="Round 1: Classic" />
+                                    <Label styleClass="gamelobby-info-line" text="Round 2: Duo" />
+                                    <Label styleClass="gamelobby-info-line" text="Round 3: Trigon" />
+                                    <Region prefHeight="8.0" minHeight="8.0" maxHeight="8.0" />
+                                    <Label styleClass="gamelobby-info-line" text="Players: 4" />
+                                    <Region maxHeight="Infinity" VBox.vgrow="ALWAYS" />
+                                    <HBox alignment="CENTER_LEFT" spacing="6.0" styleClass="gamelobby-row">
+                                       <children>
+                                          <ImageView fitHeight="24.0" fitWidth="30.0" pickOnBounds="true" preserveRatio="true">
+                                             <image>
+                                                <Image url="@../images/Trophy-TopScorer.png" />
+                                             </image>
+                                          </ImageView>
+                                          <Label styleClass="gamelobby-info-line" text="Top: Louis (150)" />
+                                       </children>
+                                    </HBox>
+                                 </children>
+                              </VBox>
+                           </children>
+                        </VBox>
+                        <VBox prefWidth="220.0" styleClass="gamelobby-section">
+                           <children>
+                              <Label styleClass="gamelobby-section-title" text="Lobby Chat" />
+                              <VBox prefHeight="300.0" prefWidth="204.0" styleClass="gamelobby-list" spacing="6.0" VBox.vgrow="ALWAYS">
+                                 <children>
+                                    <Label styleClass="gamelobby-chat-line" text="20:23 Louis: Ready?" />
+                                    <Label styleClass="gamelobby-chat-line" text="20:23 Safa: Yes" />
+                                    <Label styleClass="gamelobby-chat-line" text="20:24 Maya: One sec" />
+                                    <Label styleClass="gamelobby-chat-line" text="20:25 Anna: Lets go" />
+                                 </children>
+                              </VBox>
+                              <HBox alignment="CENTER_LEFT" spacing="8.0" styleClass="gamelobby-chat-input-row">
+                                 <children>
+                                    <TextField prefWidth="150.0" promptText="Nachricht..." styleClass="gamelobby-chat-input" />
+                                    <Button mnemonicParsing="false" prefWidth="42.0" styleClass="gamelobby-chat-send-btn" text="➤" />
+                                 </children>
+                              </HBox>
+                           </children>
+                        </VBox>
+                     </children>
+                  </HBox>
+                  <HBox alignment="CENTER" spacing="14.0" prefWidth="700.0">
+                     <children>
+                        <Button mnemonicParsing="false" prefWidth="190.0" styleClass="creategame-secondary-btn" text="← Back To Menu" onAction="#handleBackToMenu" />
+                        <Button mnemonicParsing="false" prefWidth="150.0" styleClass="gamelobby-ready-btn" text="⭘ Ready" />
+                        <Button mnemonicParsing="false" prefWidth="190.0" styleClass="mainmenu-create-btn" text="▶ Start Game"  onAction="#clickedStartGame"/>
+                     </children>
+                  </HBox>
+               </children>
+            </VBox>
+         </children>
+      </VBox>
+   </children>
+</StackPane>

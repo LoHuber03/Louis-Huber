@@ -1,0 +1,1608 @@
+/* ===== Root ===== */
+.root {
+    -fx-font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+}
+
+
+/* ===== Buttons – Glassmorphism 3D ===== */
+.button {
+    -fx-font-family: "Segoe UI Semibold", "Segoe UI", Arial, sans-serif;
+    -fx-font-size: 19px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+    /*
+     * Three background layers (bottom → top):
+     *  0. white rim  → acts as the glass border
+     *  1. glass body → semi-transparent blue-purple gradient
+     *  2. top shine  → convex-glass highlight on upper half
+     */
+    -fx-background-color:
+        rgba(255, 255, 255, 0.42),
+        linear-gradient(to bottom, rgba(110, 145, 245, 0.58), rgba(65, 100, 215, 0.42)),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.52) 0%, rgba(255, 255, 255, 0.0) 54%);
+    -fx-background-insets: 0, 1.2, 1.2;
+    -fx-background-radius: 32, 31, 31;
+    -fx-padding: 15 50 15 50;
+    -fx-cursor: hand;
+    -fx-min-width: 170;
+    -fx-effect: dropshadow(gaussian, rgba(40, 70, 210, 0.60), 20, 0.22, 0, 7);
+}
+
+.button:hover {
+    -fx-background-color:
+        rgba(255, 255, 255, 0.58),
+        linear-gradient(to bottom, rgba(140, 170, 255, 0.68), rgba(95, 130, 235, 0.52)),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.68) 0%, rgba(255, 255, 255, 0.0) 54%);
+    -fx-background-insets: 0, 1.2, 1.2;
+    -fx-background-radius: 32, 31, 31;
+    -fx-scale-x: 1.07;
+    -fx-scale-y: 1.07;
+    -fx-effect: dropshadow(gaussian, rgba(80, 130, 255, 0.85), 26, 0.30, 0, 9);
+}
+
+.button:pressed {
+    -fx-background-color:
+        rgba(255, 255, 255, 0.25),
+        linear-gradient(to bottom, rgba(65, 95, 205, 0.65), rgba(45, 75, 185, 0.55)),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.28) 0%, rgba(255, 255, 255, 0.0) 54%);
+    -fx-background-insets: 0, 1.2, 1.2;
+    -fx-background-radius: 32, 31, 31;
+    -fx-scale-x: 0.95;
+    -fx-scale-y: 0.95;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.35), 8, 0, 0, 2);
+}
+
+/* ===== Login Button (Emerald Green) ===== */
+.button.login-btn {
+    -fx-background-color:
+        rgba(255, 255, 255, 0.44),
+        linear-gradient(to bottom, rgba(115, 225, 170, 0.72), rgba(52, 175, 120, 0.56)),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.56) 0%, rgba(255, 255, 255, 0.0) 54%);
+    -fx-effect: dropshadow(gaussian, rgba(70, 210, 140, 0.72), 20, 0.24, 0, 7);
+}
+
+.button.login-btn:hover {
+    -fx-background-color:
+        rgba(255, 255, 255, 0.62),
+        linear-gradient(to bottom, rgba(145, 238, 186, 0.80), rgba(78, 196, 138, 0.62)),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.72) 0%, rgba(255, 255, 255, 0.0) 54%);
+    -fx-effect: dropshadow(gaussian, rgba(102, 238, 165, 0.92), 28, 0.34, 0, 9);
+}
+
+.button.login-btn:pressed {
+    -fx-background-color:
+        rgba(255, 255, 255, 0.28),
+        linear-gradient(to bottom, rgba(48, 160, 110, 0.76), rgba(36, 132, 90, 0.62)),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.32) 0%, rgba(255, 255, 255, 0.0) 54%);
+}
+
+/* ===== Register Button (Ruby Red) ===== */
+.button.register-btn {
+    -fx-background-color:
+        rgba(255, 255, 255, 0.44),
+        linear-gradient(to bottom, rgba(255, 145, 145, 0.74), rgba(220, 78, 92, 0.56)),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.56) 0%, rgba(255, 255, 255, 0.0) 54%);
+    -fx-effect: dropshadow(gaussian, rgba(235, 86, 104, 0.76), 20, 0.24, 0, 7);
+}
+
+.button.register-btn:hover {
+    -fx-background-color:
+        rgba(255, 255, 255, 0.62),
+        linear-gradient(to bottom, rgba(255, 168, 168, 0.82), rgba(238, 100, 112, 0.62)),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.72) 0%, rgba(255, 255, 255, 0.0) 54%);
+    -fx-effect: dropshadow(gaussian, rgba(255, 120, 132, 0.92), 28, 0.34, 0, 9);
+}
+
+.button.register-btn:pressed {
+    -fx-background-color:
+        rgba(255, 255, 255, 0.28),
+        linear-gradient(to bottom, rgba(198, 60, 80, 0.76), rgba(168, 45, 64, 0.62)),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.32) 0%, rgba(255, 255, 255, 0.0) 54%);
+}
+
+/* ===== Text Under Logo ===== */
+.logo-subtitle {
+    -fx-font-family: "Segoe UI Semibold", "Segoe UI", Arial, sans-serif;
+    -fx-font-size: 30px;
+    -fx-text-fill: #fff2b8;
+    -fx-padding: 2 0 2 0;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.48), 8, 0.15, 0, 1);
+}
+
+/* ===== Button row (HBox) ===== */
+.hbox {
+    -fx-spacing: 28;
+    -fx-padding: 16 0 4 0;
+}
+
+/* ===== Login View ===== */
+.login-root {
+    -fx-font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+}
+
+.login-card {
+    -fx-background-color:
+        rgba(10, 28, 72, 0.74),
+        linear-gradient(to bottom, rgba(128, 180, 255, 0.10), rgba(100, 150, 255, 0.02));
+    -fx-background-insets: 0, 1;
+    -fx-background-radius: 20, 19;
+    -fx-border-color: rgba(145, 205, 255, 0.42);
+    -fx-border-width: 1;
+    -fx-border-radius: 20;
+    -fx-padding: 34 38 30 38;
+    -fx-spacing: 14;
+    -fx-effect: dropshadow(gaussian, rgba(60, 130, 255, 0.38), 32, 0.16, 0, 6);
+}
+
+.login-title {
+    -fx-font-family: "Segoe UI Semibold", "Segoe UI", Arial, sans-serif;
+    -fx-font-size: 30px;
+    -fx-text-fill: rgba(238, 246, 255, 0.98);
+    -fx-alignment: CENTER;
+    -fx-effect: dropshadow(gaussian, rgba(120, 190, 255, 0.38), 8, 0.18, 0, 1);
+}
+
+.login-subtitle {
+    -fx-font-size: 15px;
+    -fx-text-fill: rgba(190, 215, 248, 0.85);
+    -fx-alignment: CENTER;
+    -fx-padding: 0 0 6 0;
+}
+
+.login-input {
+    -fx-font-size: 16px;
+    -fx-text-fill: #edf4ff;
+    -fx-prompt-text-fill: rgba(190, 210, 240, 0.72);
+    -fx-background-color: rgba(30, 55, 110, 0.50);
+    -fx-background-radius: 10;
+    -fx-border-color: rgba(120, 174, 248, 0.38);
+    -fx-border-radius: 10;
+    -fx-border-width: 1;
+    -fx-padding: 11 16 11 16;
+}
+
+.login-input:focused {
+    -fx-border-color: rgba(154, 212, 255, 0.92);
+    -fx-effect: dropshadow(gaussian, rgba(130, 205, 255, 0.46), 10, 0.2, 0, 0);
+}
+
+.button.login-submit-btn,
+.button.register-submit-btn {
+    -fx-font-size: 18px;
+    -fx-font-family: "Segoe UI Semibold", "Segoe UI", Arial, sans-serif;
+    -fx-text-fill: white;
+    -fx-background-color:
+        rgba(255, 255, 255, 0.45),
+        linear-gradient(to bottom, rgba(110, 227, 255, 0.90), rgba(56, 175, 238, 0.82)),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.55), rgba(255, 255, 255, 0.0));
+    -fx-background-insets: 0, 1, 1;
+    -fx-background-radius: 22, 21, 21;
+    -fx-padding: 11 32 11 32;
+    -fx-min-width: 180;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(93, 201, 255, 0.80), 20, 0.24, 0, 6);
+}
+
+.button.login-submit-btn:hover,
+.button.register-submit-btn:hover {
+    -fx-background-color:
+        rgba(255, 255, 255, 0.56),
+        linear-gradient(to bottom, rgba(132, 236, 255, 0.96), rgba(74, 194, 246, 0.88)),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.66), rgba(255, 255, 255, 0.0));
+    -fx-effect: dropshadow(gaussian, rgba(120, 220, 255, 0.92), 26, 0.3, 0, 8);
+    -fx-scale-x: 1.03;
+    -fx-scale-y: 1.03;
+}
+
+.button.login-submit-btn:pressed,
+.button.register-submit-btn:pressed {
+    -fx-background-color:
+        rgba(255, 255, 255, 0.30),
+        linear-gradient(to bottom, rgba(62, 178, 230, 0.92), rgba(44, 152, 210, 0.82)),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.40), rgba(255, 255, 255, 0.0));
+    -fx-scale-x: 0.98;
+    -fx-scale-y: 0.98;
+}
+
+.login-links {
+    -fx-spacing: 16;
+    -fx-padding: 6 0 0 0;
+}
+
+.login-link {
+    -fx-font-size: 14px;
+    -fx-text-fill: rgba(190, 215, 248, 0.88);
+    -fx-border-color: transparent;
+    -fx-padding: 0;
+}
+
+.login-link:hover {
+    -fx-text-fill: #dff4ff;
+    -fx-underline: true;
+}
+
+.login-separator {
+    -fx-font-size: 14px;
+    -fx-text-fill: rgba(170, 190, 220, 0.68);
+}
+
+/* ===== Main Menu ===== */
+.mainmenu-panel {
+    -fx-background-color:
+        rgba(10, 28, 72, 0.74),
+        linear-gradient(to bottom, rgba(128, 180, 255, 0.10), rgba(100, 150, 255, 0.02));
+    -fx-background-insets: 0, 1;
+    -fx-background-radius: 20, 19;
+    -fx-border-color: rgba(145, 205, 255, 0.42);
+    -fx-border-width: 1;
+    -fx-border-radius: 20;
+    -fx-padding: 28 30 24 30;
+    -fx-spacing: 16;
+    -fx-effect: dropshadow(gaussian, rgba(60, 130, 255, 0.38), 32, 0.16, 0, 6);
+}
+
+.mainmenu-title {
+    -fx-font-family: "Segoe UI Semibold", "Segoe UI", Arial, sans-serif;
+    -fx-font-size: 30px;
+    -fx-text-fill: rgba(238, 246, 255, 0.98);
+    -fx-alignment: CENTER;
+    -fx-effect: dropshadow(gaussian, rgba(120, 190, 255, 0.38), 8, 0.18, 0, 1);
+}
+
+.mainmenu-topplayers-wrap {
+    -fx-padding: 0;
+    -fx-spacing: 7;
+}
+
+.mainmenu-topplayers-title-row {
+    -fx-padding: 0;
+}
+
+.mainmenu-topplayers-title-line {
+    -fx-background-color: linear-gradient(to right, rgba(178, 214, 255, 0.0), rgba(214, 232, 252, 0.16), rgba(178, 214, 255, 0.0));
+    -fx-background-radius: 999;
+    -fx-pref-height: 0.4;
+    -fx-effect: null;
+}
+
+.mainmenu-topplayers-title-divider {
+    -fx-background-color: linear-gradient(to right, rgba(180, 216, 255, 0.0), rgba(220, 236, 255, 0.46), rgba(180, 216, 255, 0.0));
+    -fx-background-radius: 999;
+    -fx-pref-height: 1.0;
+    -fx-padding: 0 12 0 12;
+}
+
+.mainmenu-topplayers-title {
+    -fx-font-family: "Segoe UI Semibold", "Segoe UI", Arial, sans-serif;
+    -fx-font-size: 15px;
+    -fx-font-weight: 700;
+    -fx-text-fill: rgba(248, 253, 255, 1.0);
+    -fx-letter-spacing: 0.2px;
+    -fx-effect: dropshadow(gaussian, rgba(40, 84, 146, 0.58), 5, 0.10, 0, 1);
+}
+
+.mainmenu-topplayers-card {
+    -fx-background-color:
+        rgba(12, 34, 86, 0.84),
+        linear-gradient(to bottom, rgba(134, 190, 248, 0.14), rgba(80, 136, 216, 0.06));
+    -fx-background-insets: 0, 1;
+    -fx-background-radius: 12, 11;
+    -fx-border-color: rgba(168, 210, 255, 0.30);
+    -fx-border-width: 1;
+    -fx-border-radius: 12;
+    -fx-padding: 7 12 7 12;
+    -fx-spacing: 0;
+    -fx-effect: innershadow(gaussian, rgba(188, 218, 255, 0.07), 8, 0.14, 0, 1);
+}
+
+.mainmenu-topplayers-row {
+    -fx-background-color: rgba(25, 59, 130, 0.0);
+    -fx-background-radius: 0;
+    -fx-padding: 4 8 4 8;
+    -fx-spacing: 0;
+    -fx-alignment: CENTER_LEFT;
+}
+
+.mainmenu-topplayers-col-rank {
+    -fx-min-width: 62;
+    -fx-pref-width: 62;
+    -fx-max-width: 62;
+    -fx-alignment: CENTER;
+}
+
+.mainmenu-topplayers-col-player {
+    -fx-min-width: 222;
+    -fx-pref-width: 222;
+    -fx-max-width: 222;
+    -fx-alignment: CENTER_LEFT;
+    -fx-padding: 0 0 0 2;
+}
+
+.mainmenu-topplayers-col-score {
+    -fx-min-width: 120;
+    -fx-pref-width: 120;
+    -fx-max-width: 120;
+    -fx-alignment: CENTER_RIGHT;
+    -fx-padding: 0 2 0 0;
+}
+
+.mainmenu-topplayers-row-top3 {
+    -fx-background-color: transparent;
+}
+
+.mainmenu-topplayers-row-fourth {
+    -fx-background-color: transparent;
+}
+
+.mainmenu-topplayers-row-last {
+    -fx-padding: 4 8 4 8;
+}
+
+.mainmenu-topplayers-divider {
+    -fx-border-width: 0;
+}
+
+.mainmenu-topplayers-separator {
+    -fx-background-color: linear-gradient(to right, rgba(236, 246, 255, 0.0), rgba(242, 249, 255, 0.74), rgba(236, 246, 255, 0.0));
+    -fx-background-insets: 0 6 0 6;
+    -fx-pref-height: 1;
+    -fx-min-height: 1;
+    -fx-max-height: 1;
+}
+
+.mainmenu-topplayers-cell {
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
+    -fx-font-size: 14px;
+    -fx-text-fill: rgba(246, 252, 255, 1.0);
+    -fx-effect: dropshadow(gaussian, rgba(24, 52, 96, 0.52), 3, 0.08, 0, 1);
+}
+
+.mainmenu-topplayers-name {
+    -fx-font-family: "Segoe UI Semibold", "Segoe UI", Arial, sans-serif;
+    -fx-font-size: 15px;
+    -fx-font-weight: 700;
+    -fx-letter-spacing: 0.1px;
+    -fx-text-fill: rgba(255, 255, 255, 1.0);
+    -fx-effect: null;
+}
+
+.mainmenu-topplayers-score {
+    -fx-font-family: "Segoe UI Semibold", "Segoe UI", Arial, sans-serif;
+    -fx-font-size: 15px;
+    -fx-font-weight: 700;
+    -fx-letter-spacing: 0.1px;
+    -fx-text-fill: rgba(236, 252, 255, 1.0);
+    -fx-min-width: 100;
+    -fx-pref-width: 100;
+    -fx-alignment: CENTER_RIGHT;
+    -fx-effect: null;
+}
+
+.mainmenu-topplayers-rank {
+    -fx-font-family: "Palatino Linotype", "Cambria", "Georgia", serif;
+    -fx-font-size: 16px;
+    -fx-font-weight: 700;
+    -fx-text-fill: rgba(255, 235, 156, 0.98);
+    -fx-min-width: 42;
+    -fx-pref-width: 42;
+    -fx-max-width: 42;
+    -fx-alignment: CENTER;
+    -fx-padding: 0;
+    -fx-effect: dropshadow(gaussian, rgba(120, 86, 22, 0.7), 5, 0.14, 0, 1);
+}
+
+.mainmenu-topplayers-name-neutral {
+    -fx-font-family: "Palatino Linotype", "Cambria", "Georgia", serif;
+    -fx-font-size: 16px;
+    -fx-font-weight: 700;
+    -fx-letter-spacing: 0.3px;
+    -fx-text-fill: rgba(242, 249, 255, 0.98);
+    -fx-effect: null;
+}
+
+.mainmenu-topplayers-score-neutral {
+    -fx-font-family: "Palatino Linotype", "Cambria", "Georgia", serif;
+    -fx-font-size: 16px;
+    -fx-font-weight: 700;
+    -fx-letter-spacing: 0.3px;
+    -fx-text-fill: rgba(226, 240, 255, 0.96);
+    -fx-min-width: 100;
+    -fx-pref-width: 100;
+    -fx-alignment: CENTER_RIGHT;
+    -fx-effect: null;
+}
+
+.mainmenu-topplayers-rank-neutral {
+    -fx-font-family: "Palatino Linotype", "Cambria", "Georgia", serif;
+    -fx-font-size: 16px;
+    -fx-font-weight: 700;
+    -fx-text-fill: rgba(205, 224, 244, 0.95);
+    -fx-min-width: 42;
+    -fx-pref-width: 42;
+    -fx-max-width: 42;
+    -fx-alignment: CENTER;
+    -fx-padding: 0;
+    -fx-effect: dropshadow(gaussian, rgba(20, 42, 86, 0.66), 4, 0.1, 0, 1);
+}
+
+.mainmenu-topplayers-medal {
+    -fx-min-width: 42;
+    -fx-pref-width: 42;
+    -fx-max-width: 42;
+    -fx-effect: dropshadow(gaussian, rgba(28, 42, 70, 0.35), 5, 0.08, 0, 1);
+}
+
+.mainmenu-topplayers-medal-top3 {
+    -fx-effect: dropshadow(gaussian, rgba(196, 222, 255, 0.34), 7, 0.12, 0, 1);
+}
+
+.button.mainmenu-primary-btn,
+.button.mainmenu-create-btn,
+.button.mainmenu-join-btn,
+.button.mainmenu-danger-btn,
+.button.mainmenu-side-btn {
+    -fx-font-size: 18px;
+    -fx-font-family: "Segoe UI Semibold", "Segoe UI", Arial, sans-serif;
+    -fx-text-fill: white;
+    -fx-background-insets: 0, 1, 1;
+    -fx-background-radius: 22, 21, 21;
+    -fx-padding: 11 24 11 24;
+    -fx-cursor: hand;
+}
+
+.button.mainmenu-primary-btn {
+    -fx-background-color:
+        rgba(255, 255, 255, 0.45),
+        linear-gradient(to bottom, rgba(110, 227, 255, 0.90), rgba(56, 175, 238, 0.82)),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.55), rgba(255, 255, 255, 0.0));
+    -fx-effect: dropshadow(gaussian, rgba(93, 201, 255, 0.80), 20, 0.24, 0, 6);
+}
+
+.button.mainmenu-primary-btn:hover {
+    -fx-background-color:
+        rgba(255, 255, 255, 0.56),
+        linear-gradient(to bottom, rgba(132, 236, 255, 0.96), rgba(74, 194, 246, 0.88)),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.66), rgba(255, 255, 255, 0.0));
+    -fx-effect: dropshadow(gaussian, rgba(120, 220, 255, 0.92), 26, 0.3, 0, 8);
+    -fx-scale-x: 1.03;
+    -fx-scale-y: 1.03;
+}
+
+.button.mainmenu-primary-btn:pressed {
+    -fx-background-color:
+        rgba(255, 255, 255, 0.30),
+        linear-gradient(to bottom, rgba(62, 178, 230, 0.92), rgba(44, 152, 210, 0.82)),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.40), rgba(255, 255, 255, 0.0));
+    -fx-scale-x: 0.98;
+    -fx-scale-y: 0.98;
+}
+
+.button.mainmenu-create-btn {
+    -fx-background-color:
+        rgba(255, 255, 255, 0.45),
+        linear-gradient(to bottom, rgba(110, 227, 255, 0.92), rgba(56, 175, 238, 0.84)),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.55), rgba(255, 255, 255, 0.0));
+    -fx-effect: dropshadow(gaussian, rgba(93, 201, 255, 0.85), 20, 0.24, 0, 6);
+}
+
+.button.mainmenu-create-btn:hover {
+    -fx-background-color:
+        rgba(255, 255, 255, 0.58),
+        linear-gradient(to bottom, rgba(145, 240, 255, 0.98), rgba(86, 202, 250, 0.92)),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.70), rgba(255, 255, 255, 0.0));
+    -fx-effect: dropshadow(gaussian, rgba(126, 224, 255, 0.95), 30, 0.34, 0, 10);
+    -fx-scale-x: 1.07;
+    -fx-scale-y: 1.07;
+}
+
+.button.mainmenu-create-btn:pressed {
+    -fx-background-color:
+        rgba(255, 255, 255, 0.32),
+        linear-gradient(to bottom, rgba(76, 186, 238, 0.94), rgba(54, 160, 220, 0.84)),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.42), rgba(255, 255, 255, 0.0));
+    -fx-scale-x: 0.96;
+    -fx-scale-y: 0.96;
+}
+
+.button.mainmenu-join-btn {
+    -fx-background-color:
+        rgba(255, 255, 255, 0.45),
+        linear-gradient(to bottom, rgba(104, 196, 250, 0.88), rgba(92, 126, 226, 0.82)),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.55), rgba(255, 255, 255, 0.0));
+    -fx-effect: dropshadow(gaussian, rgba(98, 150, 248, 0.80), 20, 0.24, 0, 6);
+}
+
+.button.mainmenu-join-btn:hover {
+    -fx-background-color:
+        rgba(255, 255, 255, 0.56),
+        linear-gradient(to bottom, rgba(124, 210, 255, 0.94), rgba(108, 142, 236, 0.88)),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.66), rgba(255, 255, 255, 0.0));
+    -fx-effect: dropshadow(gaussian, rgba(120, 170, 255, 0.90), 26, 0.3, 0, 8);
+    -fx-scale-x: 1.03;
+    -fx-scale-y: 1.03;
+}
+
+.button.mainmenu-join-btn:pressed {
+    -fx-background-color:
+        rgba(255, 255, 255, 0.30),
+        linear-gradient(to bottom, rgba(86, 160, 230, 0.90), rgba(72, 108, 208, 0.82)),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.40), rgba(255, 255, 255, 0.0));
+    -fx-scale-x: 0.98;
+    -fx-scale-y: 0.98;
+}
+
+.button.mainmenu-danger-btn {
+    -fx-background-color:
+        rgba(255, 255, 255, 0.44),
+        linear-gradient(to bottom, rgba(238, 102, 92, 0.84), rgba(198, 42, 50, 0.70)),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.56) 0%, rgba(255, 255, 255, 0.0) 54%);
+    -fx-effect: dropshadow(gaussian, rgba(206, 46, 56, 0.88), 22, 0.26, 0, 7);
+}
+
+.button.mainmenu-danger-btn:hover {
+    -fx-background-color:
+        rgba(255, 255, 255, 0.62),
+        linear-gradient(to bottom, rgba(244, 126, 112, 0.90), rgba(220, 58, 70, 0.76)),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.72) 0%, rgba(255, 255, 255, 0.0) 54%);
+    -fx-effect: dropshadow(gaussian, rgba(228, 62, 74, 0.96), 30, 0.36, 0, 9);
+    -fx-scale-x: 1.03;
+    -fx-scale-y: 1.03;
+}
+
+.button.mainmenu-danger-btn:pressed {
+    -fx-background-color:
+        rgba(255, 255, 255, 0.28),
+        linear-gradient(to bottom, rgba(184, 30, 42, 0.86), rgba(152, 22, 32, 0.74)),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.32) 0%, rgba(255, 255, 255, 0.0) 54%);
+    -fx-scale-x: 0.98;
+    -fx-scale-y: 0.98;
+}
+
+.mainmenu-side-panel {
+    -fx-background-color:
+        rgba(10, 28, 72, 0.70),
+        linear-gradient(to bottom, rgba(128, 180, 255, 0.08), rgba(100, 150, 255, 0.02));
+    -fx-background-insets: 0, 1;
+    -fx-background-radius: 18, 17;
+    -fx-border-color: transparent;
+    -fx-border-width: 1;
+    -fx-border-radius: 18;
+    -fx-effect: dropshadow(gaussian, rgba(60, 130, 255, 0.28), 24, 0.14, 0, 5);
+}
+
+.button.mainmenu-side-btn {
+    -fx-font-family: "Segoe UI Semibold", "Segoe UI", Arial, sans-serif;
+    -fx-font-size: 12px;
+    -fx-text-fill: rgba(248, 252, 255, 0.98);
+    -fx-background-color:
+        rgba(255, 255, 255, 0.32),
+        linear-gradient(to bottom, rgba(212, 160, 60, 0.92), rgba(180, 120, 30, 0.90)),
+        linear-gradient(to bottom, rgba(255, 235, 140, 0.22), rgba(220, 180, 80, 0.0));
+    -fx-background-insets: 0, 1, 1;
+    -fx-background-radius: 16, 15, 15;
+    -fx-border-color: rgba(255, 218, 100, 0.85);
+    -fx-border-width: 0.9;
+    -fx-border-radius: 16;
+    -fx-padding: 6 12 6 12;
+    -fx-min-width: 96;
+    -fx-pref-width: 96;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(200, 140, 20, 0.68), 12, 0.20, 0, 2);
+}
+
+.button.mainmenu-side-btn:hover {
+    -fx-background-color:
+        rgba(255, 255, 255, 0.42),
+        linear-gradient(to bottom, rgba(230, 175, 80, 0.96), rgba(200, 135, 40, 0.92)),
+        linear-gradient(to bottom, rgba(255, 245, 160, 0.28), rgba(238, 200, 110, 0.0));
+    -fx-border-color: rgba(255, 235, 130, 0.95);
+    -fx-effect: dropshadow(gaussian, rgba(220, 160, 40, 0.88), 18, 0.28, 0, 4);
+    -fx-scale-x: 1.03;
+    -fx-scale-y: 1.03;
+}
+
+.button.mainmenu-side-btn:pressed {
+    -fx-background-color:
+        rgba(255, 255, 255, 0.26),
+        linear-gradient(to bottom, rgba(180, 130, 40, 0.94), rgba(150, 100, 20, 0.90)),
+        linear-gradient(to bottom, rgba(240, 210, 100, 0.16), rgba(210, 160, 60, 0.0));
+    -fx-border-color: rgba(240, 200, 80, 0.76);
+    -fx-scale-x: 0.98;
+    -fx-scale-y: 0.98;
+}
+
+.button.mainmenu-settings-btn {
+    -fx-font-size: 14px;
+    -fx-min-width: 34;
+    -fx-min-height: 34;
+    -fx-pref-width: 34;
+    -fx-pref-height: 34;
+    -fx-padding: 0;
+    -fx-background-color:
+        rgba(255, 255, 255, 0.42),
+        linear-gradient(to bottom, rgba(130, 185, 255, 0.80), rgba(79, 138, 238, 0.68)),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.56), rgba(255, 255, 255, 0.0));
+    -fx-background-insets: 0, 1, 1;
+    -fx-background-radius: 999, 999, 999;
+    -fx-effect: dropshadow(gaussian, rgba(83, 150, 255, 0.76), 20, 0.24, 0, 6);
+}
+
+.button.mainmenu-settings-btn:hover {
+    -fx-background-color:
+        rgba(255, 255, 255, 0.56),
+        linear-gradient(to bottom, rgba(154, 200, 255, 0.92), rgba(96, 156, 248, 0.78)),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.66), rgba(255, 255, 255, 0.0));
+    -fx-scale-x: 1.05;
+    -fx-scale-y: 1.05;
+}
+
+.button.mainmenu-settings-btn:pressed {
+    -fx-scale-x: 0.98;
+    -fx-scale-y: 0.98;
+}
+
+.mainmenu-help-icon {
+    -fx-font-family: "Segoe UI Semibold", "Segoe UI", Arial, sans-serif;
+    -fx-font-size: 24px;
+    -fx-text-fill: #dff4ff;
+    -fx-alignment: center;
+}
+
+/* ===== Profile View ===== */
+.profile-label {
+    -fx-font-size: 14px;
+    -fx-font-family: "Segoe UI Semibold", "Segoe UI", Arial, sans-serif;
+    -fx-text-fill: rgba(214, 232, 255, 0.92);
+}
+
+.button.profile-theme-btn,
+.toggle-button.profile-theme-btn {
+    -fx-font-size: 12px;
+    -fx-text-fill: #fff7f7;
+    -fx-min-width: 104;
+    -fx-padding: 6 10 6 10;
+    -fx-background-radius: 12, 11, 11;
+    -fx-background-insets: 0, 1, 1;
+    -fx-background-color:
+        rgba(255, 255, 255, 0.34),
+        linear-gradient(to bottom, rgba(242, 112, 108, 0.90), rgba(196, 48, 62, 0.80)),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.48), rgba(255, 255, 255, 0.0));
+    -fx-border-color: rgba(255, 184, 184, 0.70);
+    -fx-border-width: 1;
+    -fx-border-radius: 12;
+    -fx-effect: dropshadow(gaussian, rgba(224, 84, 98, 0.76), 16, 0.20, 0, 4);
+}
+
+.button.profile-theme-btn:hover,
+.toggle-button.profile-theme-btn:hover {
+    -fx-background-color:
+        rgba(255, 255, 255, 0.46),
+        linear-gradient(to bottom, rgba(248, 132, 126, 0.94), rgba(214, 62, 76, 0.84)),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.60), rgba(255, 255, 255, 0.0));
+    -fx-border-color: rgba(255, 206, 206, 0.84);
+    -fx-scale-x: 1.02;
+    -fx-scale-y: 1.02;
+}
+
+.button.profile-theme-btn:pressed,
+.toggle-button.profile-theme-btn:pressed {
+    -fx-background-color:
+        rgba(255, 255, 255, 0.24),
+        linear-gradient(to bottom, rgba(204, 58, 72, 0.90), rgba(164, 34, 46, 0.82)),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.30), rgba(255, 255, 255, 0.0));
+    -fx-border-color: rgba(246, 158, 158, 0.72);
+    -fx-scale-x: 0.98;
+    -fx-scale-y: 0.98;
+}
+
+.toggle-button.profile-theme-btn:selected {
+    -fx-text-fill: #f6fff8;
+    -fx-background-color:
+        rgba(255, 255, 255, 0.56),
+        linear-gradient(to bottom, rgba(134, 236, 162, 0.96), rgba(62, 184, 108, 0.88)),
+        linear-gradient(to bottom, rgba(232, 255, 218, 0.34), rgba(232, 255, 218, 0.0));
+    -fx-border-color: rgba(202, 255, 178, 0.92);
+    -fx-border-width: 1;
+    -fx-border-radius: 12;
+    -fx-effect: dropshadow(gaussian, rgba(122, 226, 148, 0.94), 22, 0.30, 0, 6);
+}
+
+.toggle-button.profile-theme-btn:selected:hover {
+    -fx-background-color:
+        rgba(255, 255, 255, 0.62),
+        linear-gradient(to bottom, rgba(152, 246, 176, 0.98), rgba(76, 198, 120, 0.90)),
+        linear-gradient(to bottom, rgba(242, 255, 230, 0.42), rgba(242, 255, 230, 0.0));
+}
+
+.button.profile-avatar-btn {
+    -fx-font-family: "Segoe UI Semibold", "Segoe UI", Arial, sans-serif;
+    -fx-font-size: 12px;
+    -fx-text-fill: rgba(248, 252, 255, 0.98);
+    -fx-background-color:
+        rgba(255, 255, 255, 0.30),
+        linear-gradient(to bottom, rgba(90, 130, 212, 0.92), rgba(34, 66, 146, 0.90)),
+        linear-gradient(to bottom, rgba(242, 210, 136, 0.16), rgba(206, 164, 84, 0.0));
+    -fx-background-insets: 0, 1, 1;
+    -fx-background-radius: 16, 15, 15;
+    -fx-border-color: rgba(240, 198, 112, 0.72);
+    -fx-border-width: 0.9;
+    -fx-border-radius: 16;
+    -fx-min-width: 160;
+    -fx-pref-width: 160;
+    -fx-max-width: 160;
+    -fx-padding: 6 10 6 10;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(104, 170, 255, 0.56), 12, 0.20, 0, 2);
+}
+
+.button.profile-avatar-btn:hover {
+    -fx-background-color:
+        rgba(255, 255, 255, 0.40),
+        linear-gradient(to bottom, rgba(108, 150, 228, 0.96), rgba(48, 84, 170, 0.92)),
+        linear-gradient(to bottom, rgba(250, 220, 152, 0.22), rgba(224, 182, 100, 0.0));
+    -fx-border-color: rgba(252, 220, 146, 0.90);
+}
+
+.button.profile-avatar-btn:pressed {
+    -fx-background-color:
+        rgba(255, 255, 255, 0.24),
+        linear-gradient(to bottom, rgba(66, 104, 188, 0.94), rgba(28, 56, 130, 0.90)),
+        linear-gradient(to bottom, rgba(232, 194, 118, 0.14), rgba(208, 164, 80, 0.0));
+    -fx-border-color: rgba(228, 178, 96, 0.76);
+    -fx-scale-x: 0.98;
+    -fx-scale-y: 0.98;
+}
+
+/* ===== Shared Overlay ===== */
+.view-overlay {
+    -fx-background-color: rgba(0, 0, 0, 0.46);
+}
+
+/* ===== Settings View ===== */
+.settings-card {
+    -fx-background-color:
+        rgba(10, 28, 72, 0.74),
+        linear-gradient(to bottom, rgba(128, 180, 255, 0.10), rgba(100, 150, 255, 0.02));
+    -fx-background-insets: 0, 1;
+    -fx-background-radius: 20, 19;
+    -fx-border-color: rgba(145, 205, 255, 0.42);
+    -fx-border-width: 1;
+    -fx-border-radius: 20;
+    -fx-padding: 26 30 22 30;
+    -fx-spacing: 10;
+    -fx-effect: dropshadow(gaussian, rgba(60, 130, 255, 0.38), 32, 0.16, 0, 6);
+}
+
+.settings-title {
+    -fx-font-family: "Segoe UI Semibold", "Segoe UI", Arial, sans-serif;
+    -fx-font-size: 30px;
+    -fx-text-fill: rgba(238, 246, 255, 0.98);
+    -fx-alignment: center;
+    -fx-padding: 0 0 6 0;
+    -fx-effect: dropshadow(gaussian, rgba(120, 190, 255, 0.38), 8, 0.18, 0, 1);
+}
+
+.settings-section-title {
+    -fx-font-family: "Segoe UI Semibold", "Segoe UI", Arial, sans-serif;
+    -fx-font-size: 18px;
+    -fx-text-fill: rgba(214, 232, 255, 0.98);
+    -fx-alignment: center-left;
+    -fx-padding: 2 0 0 0;
+}
+
+.settings-label {
+    -fx-font-size: 14px;
+    -fx-font-family: "Segoe UI Semibold", "Segoe UI", Arial, sans-serif;
+    -fx-text-fill: rgba(214, 232, 255, 0.92);
+    -fx-alignment: center-left;
+}
+
+.settings-row {
+    -fx-padding: 0 0 2 0;
+}
+
+.settings-btn-wrap {
+    -fx-padding: 0;
+}
+
+.slider.settings-slider .track {
+    -fx-background-color:
+        rgba(255, 255, 255, 0.30),
+        linear-gradient(to bottom, rgba(100, 145, 232, 0.86), rgba(62, 96, 186, 0.78));
+    -fx-background-insets: 0, 1;
+    -fx-background-radius: 10;
+    -fx-pref-height: 7;
+}
+
+.slider.settings-slider .thumb {
+    -fx-background-color:
+        rgba(255, 255, 255, 0.58),
+        linear-gradient(to bottom, rgba(160, 216, 255, 0.98), rgba(92, 165, 240, 0.90));
+    -fx-background-insets: 0, 1;
+    -fx-background-radius: 999;
+    -fx-padding: 9;
+    -fx-effect: dropshadow(gaussian, rgba(120, 200, 255, 0.74), 12, 0.22, 0, 2);
+}
+
+.combo-box-base.settings-select {
+    -fx-font-family: "Segoe UI Semibold", "Segoe UI", Arial, sans-serif;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #ffffff;
+    -fx-background-color: transparent;
+    -fx-background-radius: 10;
+    -fx-border-color: rgba(120, 174, 248, 0.38);
+    -fx-border-radius: 10;
+    -fx-border-width: 1;
+    -fx-padding: 6 10 6 10;
+}
+
+.combo-box-base.settings-select:focused {
+    -fx-border-color: rgba(154, 212, 255, 0.92);
+    -fx-effect: dropshadow(gaussian, rgba(130, 205, 255, 0.46), 10, 0.2, 0, 0);
+}
+
+.combo-box-base.settings-select .list-cell {
+    -fx-font-family: "Segoe UI Semibold", "Segoe UI", Arial, sans-serif;
+    -fx-font-weight: bold;
+    -fx-text-fill: #000000;
+}
+
+.combo-box-base.settings-select .list-cell:hover {
+    -fx-background-color: rgba(80, 120, 220, 0.95);
+}
+
+/* ===== Create Game View ===== */
+.creategame-card {
+    -fx-background-color: rgba(8, 18, 46, 0.92);
+    -fx-background-insets: 0;
+    -fx-background-radius: 20;
+    -fx-padding: 26 30 22 30;
+    -fx-spacing: 10;
+    -fx-effect: dropshadow(gaussian, rgba(44, 102, 216, 0.42), 32, 0.16, 0, 6);
+}
+
+.creategame-title {
+    -fx-font-family: "Segoe UI Semibold", "Segoe UI", Arial, sans-serif;
+    -fx-font-size: 30px;
+    -fx-text-fill: rgba(238, 246, 255, 0.98);
+    -fx-alignment: center;
+    -fx-padding: 0 0 6 0;
+    -fx-effect: dropshadow(gaussian, rgba(120, 190, 255, 0.38), 8, 0.18, 0, 1);
+}
+
+.creategame-label {
+    -fx-font-size: 14px;
+    -fx-font-family: "Segoe UI Semibold", "Segoe UI", Arial, sans-serif;
+    -fx-text-fill: rgba(224, 241, 255, 0.96);
+    -fx-alignment: center-left;
+}
+
+.creategame-mode-group {
+    -fx-padding: 2 0 4 0;
+}
+
+.combo-box-base.creategame-select {
+    -fx-font-family: "Segoe UI Semibold", "Segoe UI", Arial, sans-serif;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #f2fbff;
+    -fx-prompt-text-fill: rgba(214, 232, 248, 0.92);
+    -fx-background-color: rgba(50, 90, 160, 0.24);
+    -fx-background-radius: 10;
+    -fx-padding: 6 10 6 10;
+}
+
+.combo-box-base.creategame-select .text-input {
+    -fx-background-color: transparent;
+    -fx-text-fill: #f2fbff;
+}
+
+.combo-box-base.creategame-select .combo-box-popup .list-view {
+    -fx-background-color: rgba(20, 40, 80, 0.88);
+}
+
+.combo-box-base.creategame-select .list-cell {
+    -fx-font-family: "Segoe UI Semibold", "Segoe UI", Arial, sans-serif;
+    -fx-font-weight: bold;
+    -fx-text-fill: #f2fbff;
+    -fx-background-color: rgba(20, 40, 80, 0.88);
+}
+
+.combo-box-base.creategame-select .arrow {
+    -fx-background-color: rgba(196, 232, 255, 0.96);
+}
+
+.combo-box-base.creategame-select:focused {
+    -fx-border-color: rgba(148, 224, 255, 0.96);
+    -fx-effect: dropshadow(gaussian, rgba(106, 210, 255, 0.34), 8, 0.16, 0, 0);
+}
+
+.combo-box-base.creategame-select .list-cell:hover {
+    -fx-background-color: rgba(82, 156, 236, 0.92);
+}
+
+.toggle-button.creategame-mode-btn {
+    -fx-font-size: 14px;
+    -fx-font-family: "Segoe UI Semibold", "Segoe UI", Arial, sans-serif;
+    -fx-text-fill: rgba(214, 233, 246, 0.96);
+    -fx-background-color:
+        rgba(255, 255, 255, 0.12),
+        linear-gradient(to bottom, rgba(72, 96, 136, 0.90), rgba(36, 52, 86, 0.90)),
+        linear-gradient(to bottom, rgba(214, 227, 246, 0.06), rgba(214, 227, 246, 0.0));
+    -fx-background-insets: 0, 1, 1;
+    -fx-background-radius: 16, 15, 15;
+    -fx-border-color: rgba(112, 148, 198, 0.60);
+    -fx-border-width: 1;
+    -fx-border-radius: 16;
+    -fx-padding: 8 12 8 12;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(28, 42, 76, 0.34), 7, 0.14, 0, 2);
+}
+
+.toggle-button.creategame-mode-btn:hover {
+    -fx-background-color:
+        rgba(255, 255, 255, 0.16),
+        linear-gradient(to bottom, rgba(84, 112, 158, 0.92), rgba(42, 64, 106, 0.92)),
+        linear-gradient(to bottom, rgba(226, 238, 255, 0.10), rgba(226, 238, 255, 0.0));
+    -fx-border-color: rgba(124, 170, 226, 0.72);
+}
+
+.toggle-button.creategame-mode-btn:selected {
+    -fx-background-color:
+        rgba(255, 255, 255, 0.42),
+        linear-gradient(to bottom, rgba(126, 220, 244, 0.94), rgba(72, 170, 226, 0.86)),
+        linear-gradient(to bottom, rgba(232, 252, 255, 0.24), rgba(232, 252, 255, 0.0));
+    -fx-border-color: rgba(162, 232, 248, 0.86);
+    -fx-text-fill: #f2fcff;
+    -fx-effect: dropshadow(gaussian, rgba(88, 200, 236, 0.50), 12, 0.18, 0, 3);
+}
+
+.button.creategame-primary-btn,
+.button.creategame-secondary-btn {
+    -fx-font-size: 18px;
+    -fx-font-family: "Segoe UI Semibold", "Segoe UI", Arial, sans-serif;
+    -fx-text-fill: #f2fbff;
+    -fx-background-insets: 0, 1, 1;
+    -fx-background-radius: 22, 21, 21;
+    -fx-padding: 11 24 11 24;
+    -fx-cursor: hand;
+}
+
+.button.creategame-primary-btn {
+    -fx-background-color:
+        rgba(255, 255, 255, 0.42),
+        linear-gradient(to bottom, rgba(118, 226, 248, 0.92), rgba(62, 182, 228, 0.84)),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.48), rgba(255, 255, 255, 0.0));
+    -fx-effect: dropshadow(gaussian, rgba(84, 198, 236, 0.56), 14, 0.18, 0, 4);
+}
+
+.button.creategame-primary-btn:hover {
+    -fx-background-color:
+        rgba(255, 255, 255, 0.48),
+        linear-gradient(to bottom, rgba(136, 234, 252, 0.94), rgba(78, 194, 236, 0.88)),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.56), rgba(255, 255, 255, 0.0));
+    -fx-scale-x: 1.015;
+    -fx-scale-y: 1.015;
+}
+
+.button.creategame-secondary-btn {
+    -fx-background-color:
+        rgba(255, 255, 255, 0.30),
+        linear-gradient(to bottom, rgba(232, 108, 116, 0.92), rgba(188, 50, 62, 0.84)),
+        linear-gradient(to bottom, rgba(255, 230, 234, 0.24), rgba(255, 230, 234, 0.0));
+    -fx-effect: dropshadow(gaussian, rgba(186, 56, 74, 0.44), 10, 0.18, 0, 3);
+}
+
+.button.creategame-secondary-btn:hover {
+    -fx-background-color:
+        rgba(255, 255, 255, 0.36),
+        linear-gradient(to bottom, rgba(244, 130, 136, 0.94), rgba(210, 64, 78, 0.88)),
+        linear-gradient(to bottom, rgba(255, 238, 242, 0.30), rgba(255, 238, 242, 0.0));
+    -fx-scale-x: 1.01;
+    -fx-scale-y: 1.01;
+}
+
+/* ===== Join Game View ===== */
+.joingame-card {
+    -fx-background-color:
+        rgba(8, 18, 46, 0.88),
+        linear-gradient(to bottom, rgba(120, 170, 255, 0.08), rgba(80, 130, 230, 0.02));
+    -fx-background-insets: 0, 1;
+    -fx-background-radius: 20, 19;
+    -fx-border-color: rgba(132, 198, 255, 0.36);
+    -fx-border-width: 1;
+    -fx-border-radius: 20;
+    -fx-padding: 24 28 18 28;
+    -fx-spacing: 10;
+    -fx-effect: dropshadow(gaussian, rgba(44, 102, 216, 0.42), 32, 0.16, 0, 6);
+}
+
+.joingame-title {
+    -fx-font-family: "Segoe UI Semibold", "Segoe UI", Arial, sans-serif;
+    -fx-font-size: 30px;
+    -fx-text-fill: rgba(238, 246, 255, 0.98);
+    -fx-alignment: center;
+    -fx-padding: 0 0 6 0;
+    -fx-effect: dropshadow(gaussian, rgba(120, 190, 255, 0.38), 8, 0.18, 0, 1);
+}
+
+.joingame-search-row {
+    -fx-padding: 2 0 4 0;
+}
+
+.joingame-search-input {
+    -fx-font-family: "Segoe UI Semibold", "Segoe UI", Arial, sans-serif;
+    -fx-font-size: 14px;
+}
+
+.button.joingame-tool-btn {
+    -fx-font-size: 13px;
+    -fx-font-family: "Segoe UI Semibold", "Segoe UI", Arial, sans-serif;
+    -fx-text-fill: #f2fbff;
+    -fx-background-color:
+        rgba(255, 255, 255, 0.24),
+        linear-gradient(to bottom, rgba(108, 138, 186, 0.90), rgba(66, 94, 146, 0.84)),
+        linear-gradient(to bottom, rgba(230, 238, 250, 0.20), rgba(230, 238, 250, 0.0));
+    -fx-background-insets: 0, 1, 1;
+    -fx-background-radius: 16, 15, 15;
+    -fx-padding: 6 8 6 8;
+    -fx-min-width: 38;
+    -fx-min-height: 32;
+    -fx-pref-width: 38;
+    -fx-pref-height: 32;
+    -fx-effect: dropshadow(gaussian, rgba(58, 82, 118, 0.36), 8, 0.14, 0, 2);
+}
+
+.button.joingame-tool-btn:hover {
+    -fx-background-color:
+        rgba(255, 255, 255, 0.30),
+        linear-gradient(to bottom, rgba(122, 154, 204, 0.92), rgba(76, 106, 160, 0.86)),
+        linear-gradient(to bottom, rgba(236, 244, 255, 0.24), rgba(236, 244, 255, 0.0));
+}
+
+.joingame-header-row {
+    -fx-padding: 6 10 2 10;
+}
+
+.joingame-header-cell {
+    -fx-font-family: "Segoe UI Semibold", "Segoe UI", Arial, sans-serif;
+    -fx-font-size: 13px;
+    -fx-text-fill: rgba(198, 222, 248, 0.92);
+}
+
+.joingame-list {
+    -fx-background-color: rgba(16, 34, 88, 0.46);
+    -fx-background-radius: 12;
+    -fx-border-color: rgba(126, 182, 238, 0.28);
+    -fx-border-radius: 12;
+    -fx-padding: 10 10 10 10;
+}
+
+.joingame-row {
+    -fx-background-color: rgba(26, 50, 116, 0.52);
+    -fx-background-radius: 10;
+    -fx-padding: 8 10 8 10;
+}
+
+.joingame-cell {
+    -fx-font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    -fx-font-size: 13px;
+    -fx-text-fill: rgba(232, 245, 255, 0.96);
+}
+
+.button.joingame-join-btn {
+    -fx-font-size: 13px;
+    -fx-font-family: "Segoe UI Semibold", "Segoe UI", Arial, sans-serif;
+    -fx-text-fill: #f2fbff;
+    -fx-background-color:
+        rgba(255, 255, 255, 0.40),
+        linear-gradient(to bottom, rgba(118, 226, 248, 0.92), rgba(62, 182, 228, 0.84)),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.44), rgba(255, 255, 255, 0.0));
+    -fx-background-insets: 0, 1, 1;
+    -fx-background-radius: 16, 15, 15;
+    -fx-padding: 7 14 7 14;
+    -fx-min-width: 74;
+    -fx-effect: dropshadow(gaussian, rgba(84, 198, 236, 0.46), 10, 0.16, 0, 3);
+}
+
+.button.joingame-join-btn:hover {
+    -fx-background-color:
+        rgba(255, 255, 255, 0.46),
+        linear-gradient(to bottom, rgba(136, 234, 252, 0.94), rgba(78, 194, 236, 0.88)),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.54), rgba(255, 255, 255, 0.0));
+}
+
+/* ===== Game Lobby View ===== */
+.gamelobby-columns {
+    -fx-padding: 2 0 4 0;
+}
+
+.gamelobby-section {
+    -fx-background-color: rgba(16, 34, 88, 0.44);
+    -fx-background-radius: 12;
+    -fx-border-color: rgba(126, 182, 238, 0.24);
+    -fx-border-radius: 12;
+    -fx-padding: 10 10 10 10;
+    -fx-spacing: 8;
+}
+
+.gamelobby-section-title {
+    -fx-font-family: "Segoe UI Semibold", "Segoe UI", Arial, sans-serif;
+    -fx-font-size: 14px;
+    -fx-text-fill: rgba(208, 228, 252, 0.96);
+    -fx-alignment: center-left;
+}
+
+.gamelobby-list {
+    -fx-background-color: rgba(12, 26, 70, 0.52);
+    -fx-background-radius: 10;
+    -fx-border-color: rgba(118, 174, 232, 0.22);
+    -fx-border-radius: 10;
+    -fx-padding: 8 8 8 8;
+}
+
+.gamelobby-row {
+    -fx-background-color: rgba(26, 50, 116, 0.52);
+    -fx-background-radius: 8;
+    -fx-padding: 6 8 6 8;
+}
+
+.gamelobby-player-name,
+.gamelobby-chat-line {
+    -fx-font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    -fx-font-size: 13px;
+    -fx-text-fill: rgba(232, 245, 255, 0.96);
+}
+
+.gamelobby-info-line {
+    -fx-font-family: "Palatino Linotype", "Cambria", "Georgia", serif;
+    -fx-font-size: 15px;
+    -fx-font-weight: 700;
+    -fx-text-fill: rgba(238, 248, 255, 0.98);
+}
+
+.gamelobby-status-ready {
+    -fx-font-family: "Segoe UI Semibold", "Segoe UI", Arial, sans-serif;
+    -fx-font-size: 12px;
+    -fx-text-fill: rgba(162, 246, 194, 0.96);
+}
+
+.gamelobby-status-pending {
+    -fx-font-family: "Segoe UI Semibold", "Segoe UI", Arial, sans-serif;
+    -fx-font-size: 12px;
+    -fx-text-fill: rgba(255, 214, 143, 0.96);
+}
+
+.gamelobby-chat-input-row {
+    -fx-padding: 2 0 0 0;
+}
+
+.gamelobby-chat-input {
+    -fx-font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    -fx-font-size: 12px;
+    -fx-text-fill: #edf4ff;
+    -fx-prompt-text-fill: rgba(190, 210, 240, 0.72);
+    -fx-background-color: rgba(24, 48, 102, 0.62);
+    -fx-background-radius: 8;
+    -fx-border-color: rgba(120, 174, 248, 0.30);
+    -fx-border-radius: 8;
+    -fx-border-width: 1;
+    -fx-padding: 6 10 6 10;
+}
+
+.gamelobby-chat-input:focused {
+    -fx-border-color: rgba(154, 212, 255, 0.90);
+    -fx-effect: dropshadow(gaussian, rgba(130, 205, 255, 0.34), 8, 0.16, 0, 0);
+}
+
+.button.gamelobby-chat-send-btn {
+    -fx-font-family: "Segoe UI Semibold", "Segoe UI", Arial, sans-serif;
+    -fx-font-size: 14px;
+    -fx-text-fill: #f2fbff;
+    -fx-background-color:
+        rgba(255, 255, 255, 0.40),
+        linear-gradient(to bottom, rgba(118, 226, 248, 0.92), rgba(62, 182, 228, 0.84)),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.44), rgba(255, 255, 255, 0.0));
+    -fx-background-insets: 0, 1, 1;
+    -fx-background-radius: 12, 11, 11;
+    -fx-padding: 6 10 6 10;
+    -fx-min-width: 42;
+    -fx-pref-width: 42;
+    -fx-max-width: 42;
+    -fx-min-height: 30;
+    -fx-pref-height: 30;
+    -fx-max-height: 30;
+    -fx-effect: dropshadow(gaussian, rgba(84, 198, 236, 0.42), 8, 0.14, 0, 2);
+}
+
+.button.gamelobby-chat-send-btn:hover {
+    -fx-background-color:
+        rgba(255, 255, 255, 0.46),
+        linear-gradient(to bottom, rgba(136, 234, 252, 0.94), rgba(78, 194, 236, 0.88)),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.54), rgba(255, 255, 255, 0.0));
+}
+
+.button.gamelobby-ready-btn {
+    -fx-font-family: "Segoe UI Semibold", "Segoe UI", Arial, sans-serif;
+    -fx-font-size: 15px;
+    -fx-text-fill: #f2fbff;
+    -fx-background-color:
+        rgba(255, 255, 255, 0.40),
+        linear-gradient(to bottom, rgba(168, 224, 255, 0.90), rgba(118, 190, 248, 0.84)),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.44), rgba(255, 255, 255, 0.0));
+    -fx-background-insets: 0, 1, 1;
+    -fx-background-radius: 16, 15, 15;
+    -fx-padding: 10 20 10 20;
+    -fx-effect: dropshadow(gaussian, rgba(102, 200, 255, 0.50), 12, 0.18, 0, 3);
+}
+
+.button.gamelobby-ready-btn:hover {
+    -fx-background-color:
+        rgba(255, 255, 255, 0.48),
+        linear-gradient(to bottom, rgba(182, 232, 255, 0.94), rgba(132, 204, 255, 0.88)),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.54), rgba(255, 255, 255, 0.0));
+    -fx-scale-x: 1.05;
+    -fx-scale-y: 1.05;
+    -fx-effect: dropshadow(gaussian, rgba(140, 220, 255, 0.70), 16, 0.24, 0, 5);
+}
+
+.button.gamelobby-ready-btn:pressed {
+    -fx-background-color:
+        rgba(255, 255, 255, 0.28),
+        linear-gradient(to bottom, rgba(100, 170, 240, 0.90), rgba(68, 140, 220, 0.84)),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.32), rgba(255, 255, 255, 0.0));
+    -fx-scale-x: 0.98;
+    -fx-scale-y: 0.98;
+}
+
+/* ===== In Game View ===== */
+.ingame-overlay {
+    -fx-background-color: rgba(0, 0, 0, 0.18);
+}
+
+.ingame-board-wrap {
+    -fx-background-color:
+        rgba(8, 20, 52, 0.72),
+        linear-gradient(to bottom, rgba(180, 220, 255, 0.10), rgba(120, 170, 255, 0.02));
+    -fx-background-insets: 0, 1;
+    -fx-background-radius: 16, 15;
+    -fx-border-color: rgba(170, 220, 255, 0.34);
+    -fx-border-width: 1;
+    -fx-border-radius: 16;
+    -fx-padding: 10 10 10 10;
+    -fx-effect: dropshadow(gaussian, rgba(70, 150, 255, 0.34), 22, 0.16, 0, 4);
+}
+
+.ingame-turn-title {
+    -fx-font-family: "Segoe UI Semibold", "Segoe UI", Arial, sans-serif;
+    -fx-font-size: 16px;
+    -fx-text-fill: rgba(238, 248, 255, 0.98);
+    -fx-padding: 0 0 2 4;
+    -fx-effect: dropshadow(gaussian, rgba(30, 76, 148, 0.52), 6, 0.12, 0, 1);
+}
+
+.ingame-board-grid {
+    -fx-background-color:
+        rgba(12, 32, 70, 0.95),
+        radial-gradient(radius 150%, rgba(40, 80, 140, 0.20), rgba(12, 32, 70, 0.0));
+    -fx-background-insets: 0, 0;
+    -fx-background-radius: 8, 8;
+    -fx-border-color: rgba(140, 190, 255, 0.45);
+    -fx-border-radius: 8;
+    -fx-border-width: 1;
+    -fx-grid-lines-visible: true;
+    -fx-effect:
+        innershadow(gaussian, rgba(120, 180, 255, 0.20), 12, 0.15, 0, 0),
+        dropshadow(gaussian, rgba(40, 100, 200, 0.25), 8, 0.12, 0, 2);
+}
+
+.ingame-board-grid .grid-line {
+    -fx-stroke: rgba(130, 180, 240, 0.50);
+    -fx-stroke-width: 1.0;
+}
+
+.game-cell {
+    -fx-background-color: rgba(15, 35, 70, 0.0);
+    -fx-border-color: transparent;
+    -fx-cursor: hand;
+}
+
+.game-cell:hover {
+    -fx-background-color: rgba(100, 150, 220, 0.25);
+    -fx-effect: innershadow(gaussian, rgba(150, 190, 255, 0.35), 3, 0.12, 0, 0);
+}
+
+.game-cell:pressed {
+    -fx-background-color: rgba(150, 190, 255, 0.40);
+    -fx-effect: innershadow(gaussian, rgba(120, 170, 255, 0.50), 4, 0.15, 0, 0);
+}
+
+/* ===== Player Start Zones ===== */
+.player-1-start {
+    -fx-background-color: rgba(200, 80, 80, 0.40);
+}
+
+.player-1-start:hover {
+    -fx-background-color: rgba(220, 100, 100, 0.55);
+    -fx-effect: innershadow(gaussian, rgba(240, 120, 120, 0.40), 3, 0.12, 0, 0);
+}
+
+.player-2-start {
+    -fx-background-color: rgba(80, 140, 220, 0.40);
+}
+
+.player-2-start:hover {
+    -fx-background-color: rgba(100, 160, 240, 0.55);
+    -fx-effect: innershadow(gaussian, rgba(120, 180, 255, 0.40), 3, 0.12, 0, 0);
+}
+
+.player-3-start {
+    -fx-background-color: rgba(200, 180, 80, 0.40);
+}
+
+.player-3-start:hover {
+    -fx-background-color: rgba(220, 200, 100, 0.55);
+    -fx-effect: innershadow(gaussian, rgba(240, 220, 120, 0.40), 3, 0.12, 0, 0);
+}
+
+.player-4-start {
+    -fx-background-color: rgba(80, 180, 100, 0.40);
+}
+
+.player-4-start:hover {
+    -fx-background-color: rgba(100, 200, 120, 0.55);
+    -fx-effect: innershadow(gaussian, rgba(140, 230, 150, 0.40), 3, 0.12, 0, 0);
+}
+
+.ingame-chat-panel {
+    -fx-background-color:
+        rgba(10, 28, 72, 0.80),
+        linear-gradient(to bottom, rgba(128, 180, 255, 0.12), rgba(100, 150, 255, 0.03));
+    -fx-background-insets: 0, 1;
+    -fx-background-radius: 14, 13;
+    -fx-border-color: rgba(145, 205, 255, 0.44);
+    -fx-border-width: 1;
+    -fx-border-radius: 14;
+    -fx-padding: 10 10 10 10;
+    -fx-effect: dropshadow(gaussian, rgba(60, 130, 255, 0.40), 20, 0.18, 0, 5);
+}
+
+.ingame-chat-area {
+    -fx-font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    -fx-font-size: 12px;
+    -fx-text-fill: rgba(234, 246, 255, 0.96);
+    -fx-background-color: rgba(12, 26, 70, 0.70);
+    -fx-background-insets: 0;
+    -fx-background-radius: 10;
+    -fx-border-color: rgba(126, 182, 238, 0.26);
+    -fx-border-radius: 10;
+    -fx-padding: 6;
+}
+
+.ingame-chat-area .content {
+    -fx-background-color: rgba(12, 26, 70, 0.70);
+    -fx-background-radius: 10;
+}
+
+.ingame-tray-wrap {
+    -fx-background-color: rgba(8, 18, 46, 0.74);
+    -fx-background-radius: 14;
+    -fx-border-color: rgba(145, 205, 255, 0.30);
+    -fx-border-radius: 14;
+    -fx-border-width: 1;
+    -fx-padding: 8 8 8 8;
+}
+
+.ingame-tray-scroll {
+    -fx-background-color: transparent;
+}
+
+.ingame-tray-scroll > .viewport {
+    -fx-background-color: rgba(14, 30, 78, 0.56);
+    -fx-background-radius: 10;
+}
+
+.ingame-actions-panel {
+    -fx-background-color: rgba(10, 24, 64, 0.46);
+    -fx-background-radius: 12;
+    -fx-border-color: rgba(144, 198, 255, 0.18);
+    -fx-border-radius: 12;
+    -fx-padding: 8 6 8 6;
+}
+
+.button.ingame-action-btn {
+    -fx-font-family: "Segoe UI Semibold", "Segoe UI", Arial, sans-serif;
+    -fx-font-size: 12px;
+    -fx-text-fill: #f2fbff;
+    -fx-background-color:
+        rgba(255, 255, 255, 0.28),
+        linear-gradient(to bottom, rgba(104, 172, 222, 0.86), rgba(62, 132, 190, 0.80)),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.42), rgba(255, 255, 255, 0.0));
+    -fx-background-insets: 0, 1, 1;
+    -fx-background-radius: 12, 11, 11;
+    -fx-padding: 6 10 6 10;
+    -fx-min-width: 92;
+    -fx-pref-width: 92;
+    -fx-max-width: 92;
+    -fx-min-height: 28;
+    -fx-pref-height: 28;
+    -fx-max-height: 28;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(76, 152, 208, 0.32), 6, 0.10, 0, 1);
+}
+
+.button.ingame-action-btn:hover {
+    -fx-background-color:
+        rgba(255, 255, 255, 0.34),
+        linear-gradient(to bottom, rgba(118, 192, 236, 0.90), rgba(74, 152, 212, 0.84)),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.50), rgba(255, 255, 255, 0.0));
+}
+
+.button.ingame-action-primary-btn {
+    -fx-font-family: "Segoe UI Semibold", "Segoe UI", Arial, sans-serif;
+    -fx-font-size: 12px;
+    -fx-text-fill: #f2fbff;
+    -fx-background-color:
+        rgba(255, 255, 255, 0.34),
+        linear-gradient(to bottom, rgba(106, 214, 150, 0.94), rgba(48, 156, 96, 0.88)),
+        linear-gradient(to bottom, rgba(232, 255, 240, 0.46), rgba(232, 255, 240, 0.0));
+    -fx-background-insets: 0, 1, 1;
+    -fx-background-radius: 12, 11, 11;
+    -fx-padding: 6 10 6 10;
+    -fx-min-width: 96;
+    -fx-pref-width: 96;
+    -fx-max-width: 96;
+    -fx-min-height: 28;
+    -fx-pref-height: 28;
+    -fx-max-height: 28;
+    -fx-border-color: rgba(154, 238, 188, 0.78);
+    -fx-border-width: 1;
+    -fx-border-radius: 12;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(66, 176, 110, 0.44), 8, 0.14, 0, 2);
+}
+
+.button.ingame-action-primary-btn:hover {
+    -fx-background-color:
+        rgba(255, 255, 255, 0.40),
+        linear-gradient(to bottom, rgba(126, 228, 166, 0.96), rgba(62, 174, 110, 0.90)),
+        linear-gradient(to bottom, rgba(242, 255, 246, 0.54), rgba(242, 255, 246, 0.0));
+    -fx-border-color: rgba(182, 246, 208, 0.90);
+}
+
+.button.ingame-exit-btn {
+    -fx-font-family: "Segoe UI Emoji", "Segoe UI Symbol", "Segoe UI", Arial, sans-serif;
+    -fx-font-size: 18px;
+    -fx-text-fill: rgba(255, 242, 242, 0.98);
+    -fx-background-color:
+        rgba(255, 255, 255, 0.30),
+        linear-gradient(to bottom, rgba(236, 96, 102, 0.94), rgba(176, 42, 54, 0.88)),
+        linear-gradient(to bottom, rgba(255, 222, 226, 0.28), rgba(255, 222, 226, 0.0));
+    -fx-background-insets: 0, 1, 1;
+    -fx-background-radius: 12, 11, 11;
+    -fx-border-color: rgba(255, 176, 182, 0.82);
+    -fx-border-width: 1;
+    -fx-border-radius: 12;
+    -fx-padding: 4 8 4 8;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(214, 62, 78, 0.46), 12, 0.20, 0, 2);
+}
+
+.button.ingame-exit-btn:hover {
+    -fx-background-color:
+        rgba(255, 255, 255, 0.36),
+        linear-gradient(to bottom, rgba(248, 120, 126, 0.96), rgba(198, 56, 68, 0.90)),
+        linear-gradient(to bottom, rgba(255, 236, 238, 0.34), rgba(255, 236, 238, 0.0));
+}
+
+.button.ingame-exit-btn:pressed {
+    -fx-background-color:
+        rgba(255, 255, 255, 0.22),
+        linear-gradient(to bottom, rgba(198, 56, 68, 0.96), rgba(154, 34, 46, 0.90)),
+        linear-gradient(to bottom, rgba(255, 210, 214, 0.18), rgba(255, 210, 214, 0.0));
+    -fx-scale-x: 0.97;
+    -fx-scale-y: 0.97;
+}
+
+.ingame-player-chip {
+    -fx-background-color:
+        rgba(8, 26, 68, 0.82),
+        linear-gradient(to bottom, rgba(142, 188, 255, 0.12), rgba(88, 146, 236, 0.04));
+    -fx-background-insets: 0, 1;
+    -fx-background-radius: 15, 14;
+    -fx-border-color: rgba(154, 208, 255, 0.34);
+    -fx-border-radius: 15;
+    -fx-border-width: 1;
+    -fx-padding: 8 12 8 10;
+    -fx-spacing: 8;
+    -fx-effect: dropshadow(gaussian, rgba(48, 110, 206, 0.28), 12, 0.14, 0, 2);
+}
+
+.ingame-player-chip-active {
+    -fx-border-color: rgba(255, 216, 130, 0.96);
+    -fx-border-width: 1.3;
+    -fx-effect:
+        dropshadow(gaussian, rgba(255, 218, 140, 0.70), 14, 0.24, 0, 0),
+        dropshadow(gaussian, rgba(208, 162, 74, 0.46), 26, 0.28, 0, 0);
+}
+
+.ingame-player-name {
+    -fx-font-family: "Segoe UI Semibold", "Segoe UI", Arial, sans-serif;
+    -fx-font-size: 15px;
+    -fx-text-fill: rgba(244, 252, 255, 0.99);
+    -fx-effect: dropshadow(gaussian, rgba(24, 52, 98, 0.44), 4, 0.1, 0, 1);
+}
+
+.ingame-player-score {
+    -fx-font-family: "Segoe UI Semibold", "Segoe UI", Arial, sans-serif;
+    -fx-font-size: 16px;
+    -fx-font-weight: 700;
+    -fx-text-fill: rgba(234, 248, 255, 0.98);
+    -fx-min-width: 36;
+    -fx-pref-width: 36;
+    -fx-alignment: center-right;
+    -fx-text-alignment: right;
+}
+
+.ingame-player-score-blue {
+    -fx-text-fill: rgba(124, 208, 255, 1.0);
+}
+
+.ingame-player-symbol {
+    -fx-effect: dropshadow(gaussian, rgba(18, 44, 84, 0.40), 4, 0.1, 0, 1);
+}
+
+.ingame-player-dot {
+    -fx-background-color:
+        rgba(255, 248, 196, 1.0),
+        linear-gradient(to bottom, rgba(255, 234, 140, 1.0), rgba(242, 189, 72, 0.95));
+    -fx-background-insets: 0, 1;
+    -fx-background-radius: 999, 999;
+    -fx-border-color: rgba(255, 224, 130, 0.9);
+    -fx-border-width: 1;
+    -fx-border-radius: 999;
+    -fx-effect: dropshadow(gaussian, rgba(245, 196, 86, 0.75), 10, 0.25, 0, 0);
+}
+
+.ingame-side-avatars {
+    -fx-padding: 10 8 10 8;
+}
+
+.ingame-player-chip-side {
+    -fx-background-color:
+        rgba(6, 20, 56, 0.86),
+        linear-gradient(to bottom, rgba(150, 200, 255, 0.14), rgba(95, 152, 244, 0.05));
+    -fx-background-insets: 0, 1;
+    -fx-background-radius: 16, 15;
+    -fx-border-color: rgba(168, 218, 255, 0.42);
+    -fx-border-width: 1;
+    -fx-border-radius: 16;
+    -fx-padding: 9 12 9 10;
+    -fx-effect:
+        dropshadow(gaussian, rgba(24, 58, 130, 0.40), 14, 0.16, 0, 3),
+        innershadow(gaussian, rgba(180, 224, 255, 0.10), 8, 0.12, 0, 1);
+}
+
+.ingame-player-chip-side .ingame-player-name {
+    -fx-font-size: 16px;
+}
+
+.ingame-player-chip-side .ingame-player-score {
+    -fx-font-size: 17px;
+}
+
+.ingame-tip-box {
+    -fx-background-color: rgba(16, 34, 88, 0.48);
+    -fx-background-radius: 12;
+    -fx-border-color: rgba(255, 205, 120, 0.38);
+    -fx-border-radius: 12;
+    -fx-padding: 6 8 6 8;
+}
+
+.ingame-tip-text {
+    -fx-font-family: "Segoe UI Semibold", "Segoe UI", Arial, sans-serif;
+    -fx-font-size: 12px;
+    -fx-text-fill: rgba(255, 240, 214, 0.98);
+}
+

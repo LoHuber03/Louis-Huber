@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.ToggleButton?>
+<?import javafx.scene.control.ToggleGroup?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<StackPane fx:id="rootPane" maxHeight="Infinity" maxWidth="Infinity" prefHeight="600.0" prefWidth="800.0" styleClass="login-root" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="de.unimannheim.blocks.controller.ProfileController">
+   <fx:define>
+      <ToggleGroup fx:id="themeGroup" />
+   </fx:define>
+   <children>
+      <ImageView fitHeight="${rootPane.height}" fitWidth="${rootPane.width}" pickOnBounds="true" preserveRatio="false">
+         <image>
+            <Image url="@../images/Screen-2.png" />
+         </image>
+      </ImageView>
+      <Region maxHeight="Infinity" maxWidth="Infinity" style="-fx-background-color: rgba(0,0,0,0.46);" StackPane.alignment="CENTER" />
+      <VBox alignment="CENTER" spacing="0.0" StackPane.alignment="CENTER">
+         <children>
+            <ImageView fitHeight="300.0" fitWidth="620.0" mouseTransparent="true" pickOnBounds="true" preserveRatio="true" viewOrder="-1.0" translateY="-56.0">
+               <image>
+                  <Image url="@../images/AnyBlocks design.png" />
+               </image>
+            </ImageView>
+            <VBox alignment="TOP_CENTER" maxWidth="580.0" prefHeight="470.0" prefWidth="580.0" styleClass="login-card" translateY="-100.0">
+               <children>
+                  <Label maxWidth="Infinity" styleClass="mainmenu-title" text="Profile" />
+                  <HBox alignment="TOP_LEFT" spacing="20.0">
+                     <children>
+                        <VBox alignment="TOP_CENTER" prefWidth="190.0" spacing="8.0">
+                           <children>
+                              <StackPane prefHeight="116.0" prefWidth="190.0" translateY="-10.0">
+                                 <children>
+                                    <ImageView fitHeight="150.0" fitWidth="170.0" mouseTransparent="true" pickOnBounds="false" preserveRatio="true">
+                                       <image>
+                                          <Image url="@../images/Ring.png" />
+                                       </image>
+                                    </ImageView>
+                                    <Label styleClass="mainmenu-help-icon" text="?" />
+                                 </children>
+                              </StackPane>
+                              <Button mnemonicParsing="false" prefWidth="160.0" styleClass="profile-avatar-btn" text="🖼 Change Avatar" translateY="-6.0" />
+                           </children>
+                        </VBox>
+                        <VBox prefWidth="310.0" spacing="10.0">
+                           <children>
+                              <HBox alignment="CENTER_LEFT" spacing="10.0">
+                                 <children>
+                                    <Label prefWidth="155.0" styleClass="profile-label" text="Username" />
+                                    <TextField maxWidth="Infinity" promptText="Username" styleClass="login-input" />
+                                 </children>
+                              </HBox>
+                              <HBox alignment="CENTER_LEFT" spacing="10.0">
+                                 <children>
+                                    <Label prefWidth="155.0" styleClass="profile-label" text="New Password" />
+                                    <PasswordField maxWidth="Infinity" promptText="New Password" styleClass="login-input" />
+                                 </children>
+                              </HBox>
+                              <HBox alignment="CENTER_LEFT" spacing="10.0">
+                                 <children>
+                                    <Label prefWidth="155.0" styleClass="profile-label" text="Confirm Password" />
+                                    <PasswordField maxWidth="Infinity" promptText="Confirm Password" styleClass="login-input" />
+                                 </children>
+                              </HBox>
+                           </children>
+                        </VBox>
+                     </children>
+                  </HBox>
+                  <Label maxWidth="Infinity" styleClass="login-subtitle" text="Choose Your Theme" />
+                  <HBox alignment="CENTER" spacing="14.0">
+                     <children>
+                        <VBox alignment="TOP_CENTER" spacing="6.0">
+                           <children>
+                              <ImageView fitHeight="70.0" fitWidth="120.0" pickOnBounds="true" preserveRatio="true">
+                                 <image>
+                                    <Image url="@../images/Classic-Theme.png" />
+                                 </image>
+                              </ImageView>
+                              <ToggleButton mnemonicParsing="false" prefWidth="108.0" selected="true" styleClass="profile-theme-btn" text="Classic" toggleGroup="$themeGroup" />
+                           </children>
+                        </VBox>
+                        <VBox alignment="TOP_CENTER" spacing="6.0">
+                           <children>
+                              <ImageView fitHeight="70.0" fitWidth="120.0" pickOnBounds="true" preserveRatio="true">
+                                 <image>
+                                    <Image url="@../images/Neon-Teme.png" />
+                                 </image>
+                              </ImageView>
+                              <ToggleButton mnemonicParsing="false" prefWidth="108.0" styleClass="profile-theme-btn" text="Neon" toggleGroup="$themeGroup" />
+                           </children>
+                        </VBox>
+                        <VBox alignment="TOP_CENTER" spacing="6.0">
+                           <children>
+                              <ImageView fitHeight="70.0" fitWidth="120.0" pickOnBounds="true" preserveRatio="true">
+                                 <image>
+                                    <Image url="@../images/SunSet-Theme.png" />
+                                 </image>
+                              </ImageView>
+                              <ToggleButton mnemonicParsing="false" prefWidth="108.0" styleClass="profile-theme-btn" text="Sunset" toggleGroup="$themeGroup" />
+                           </children>
+                        </VBox>
+                     </children>
+                  </HBox>
+                  <HBox alignment="CENTER" spacing="16.0">
+                     <children>
+                        <Button mnemonicParsing="false" prefWidth="220.0" styleClass="mainmenu-create-btn" text="✓ Save Changes" />
+                        <Button mnemonicParsing="false" prefWidth="220.0" styleClass="mainmenu-danger-btn" text="← Back to Menu" onAction="#onBackClick" />
+                     </children>
+                  </HBox>
+               </children>
+            </VBox>
+         </children>
+      </VBox>
+   </children>
+</StackPane>

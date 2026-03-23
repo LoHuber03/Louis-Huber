@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.String?>
+<?import javafx.collections.FXCollections?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Slider?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<StackPane fx:id="rootPane" maxHeight="Infinity" maxWidth="Infinity" prefHeight="600.0" prefWidth="800.0" styleClass="login-root" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="de.unimannheim.blocks.controller.SettingsController">
+   <children>
+      <ImageView fitHeight="${rootPane.height}" fitWidth="${rootPane.width}" pickOnBounds="true" preserveRatio="false">
+         <image>
+            <Image url="@../images/Screen-2.png" />
+         </image>
+      </ImageView>
+      <Region maxHeight="Infinity" maxWidth="Infinity" styleClass="view-overlay" StackPane.alignment="CENTER" />
+      <VBox alignment="CENTER" spacing="0.0" StackPane.alignment="CENTER">
+         <children>
+            <ImageView fitHeight="300.0" fitWidth="620.0" mouseTransparent="true" pickOnBounds="true" preserveRatio="true" viewOrder="-1.0" translateY="-56.0">
+               <image>
+                  <Image url="@../images/AnyBlocks design.png" />
+               </image>
+            </ImageView>
+            <VBox alignment="TOP_CENTER" maxWidth="500.0" prefHeight="440.0" prefWidth="500.0" styleClass="settings-card" translateY="-100.0">
+               <children>
+                  <Label maxWidth="Infinity" styleClass="settings-title" text="Settings" />
+                  <Label maxWidth="Infinity" styleClass="settings-section-title" text="Audio" />
+                  <Label maxWidth="Infinity" styleClass="settings-label" text="Music Volume" />
+                  <HBox alignment="CENTER_LEFT" spacing="12.0" styleClass="settings-row">
+                     <children>
+                        <ImageView fitHeight="24.0" fitWidth="24.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../images/Music-Logo.png" />
+                           </image>
+                        </ImageView>
+                        <Slider maxWidth="Infinity" prefWidth="340.0" styleClass="settings-slider" HBox.hgrow="ALWAYS" />
+                     </children>
+                  </HBox>
+                  <Label maxWidth="Infinity" styleClass="settings-label" text="Sound Effects" />
+                  <HBox alignment="CENTER_LEFT" spacing="12.0" styleClass="settings-row">
+                     <children>
+                        <ImageView fitHeight="24.0" fitWidth="24.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../images/Sound-Logo.png" />
+                           </image>
+                        </ImageView>
+                        <Slider maxWidth="Infinity" prefWidth="340.0" styleClass="settings-slider" HBox.hgrow="ALWAYS" />
+                     </children>
+                  </HBox>
+                  <Label maxWidth="Infinity" styleClass="settings-label" text="Resolution" />
+                  <HBox alignment="CENTER_LEFT" spacing="12.0" styleClass="settings-row">
+                     <children>
+                        <ImageView fitHeight="24.0" fitWidth="24.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../images/Resolution-Logo.png" />
+                           </image>
+                        </ImageView>
+                        <ComboBox maxWidth="Infinity" prefWidth="340.0" promptText="1280 x 720" styleClass="settings-select" HBox.hgrow="ALWAYS">
+                           <items>
+                              <FXCollections fx:factory="observableArrayList">
+                                 <String fx:value="1280 x 720" />
+                                 <String fx:value="1920 x 1080" />
+                                 <String fx:value="2560 x 1440" />
+                              </FXCollections>
+                           </items>
+                        </ComboBox>
+                     </children>
+                  </HBox>
+                  <VBox alignment="CENTER" prefHeight="56.0" prefWidth="440.0" styleClass="settings-btn-wrap">
+                     <children>
+                        <Button mnemonicParsing="false" prefWidth="220.0" styleClass="mainmenu-danger-btn" text="🗑 Delete Account" />
+                     </children>
+                     <padding>
+                        <Insets top="8.0" />
+                     </padding>
+                  </VBox>
+                  <VBox alignment="BOTTOM_CENTER" prefHeight="70.0" prefWidth="440.0" styleClass="settings-btn-wrap">
+                     <children>
+                        <Button mnemonicParsing="false" prefWidth="220.0" styleClass="mainmenu-join-btn" text="← Back To Menu" onAction="#backToMenuClicked"/>
+                     </children>
+                  </VBox>
+               </children>
+            </VBox>
+         </children>
+      </VBox>
+   </children>
+</StackPane>

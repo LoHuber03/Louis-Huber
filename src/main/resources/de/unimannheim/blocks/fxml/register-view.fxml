@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Hyperlink?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+
+<StackPane fx:id="rootPane" maxHeight="Infinity" maxWidth="Infinity" prefHeight="600.0" prefWidth="800.0" styleClass="login-root" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="de.unimannheim.blocks.controller.RegisterController">
+   <children>
+      <ImageView fitHeight="${rootPane.height}" fitWidth="${rootPane.width}" pickOnBounds="true" preserveRatio="false">
+         <image>
+            <Image url="@../images/Screen-2.png" />
+         </image>
+      </ImageView>
+      <Region maxHeight="Infinity" maxWidth="Infinity" style="-fx-background-color: rgba(0,0,0,0.46);" StackPane.alignment="CENTER" />
+      <VBox alignment="CENTER" spacing="0.0" StackPane.alignment="CENTER">
+         <children>
+            <ImageView fitHeight="300.0" fitWidth="620.0" pickOnBounds="true" preserveRatio="true" viewOrder="-1.0" translateY="-56.0">
+               <image>
+                  <Image url="@../images/AnyBlocks design.png" />
+               </image>
+            </ImageView>
+            <VBox alignment="TOP_CENTER" maxWidth="500.0" prefHeight="420.0" prefWidth="500.0" styleClass="login-card" translateY="-100.0">
+               <children>
+                  <Label alignment="TOP_CENTER" contentDisplay="TOP" maxWidth="Infinity" styleClass="login-title" text="Register" textAlignment="CENTER" />
+                  <Label maxWidth="Infinity" styleClass="login-subtitle" text="Sign up to get started" />
+                  <TextField maxWidth="Infinity" promptText="Username" styleClass="login-input" />
+                  <TextField maxWidth="Infinity" promptText="Email" styleClass="login-input" />
+                  <PasswordField maxWidth="Infinity" promptText="Password" styleClass="login-input" />
+                  <PasswordField maxWidth="Infinity" promptText="Confirm Password" styleClass="login-input" />
+                  <Button mnemonicParsing="false" onAction="#onCreateAccountClick" prefWidth="220.0" styleClass="register-submit-btn" text="👤 Create Account" />
+                  <Hyperlink onAction="#onBackClick" styleClass="login-link" text="Back to login" />
+               </children>
+            </VBox>
+         </children>
+      </VBox>
+   </children>
+</StackPane>

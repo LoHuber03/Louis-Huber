@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<StackPane fx:id="rootPane" maxHeight="Infinity" maxWidth="Infinity" prefHeight="600.0" prefWidth="800.0" styleClass="login-root" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="de.unimannheim.blocks.controller.mainMenuController">
+   <children>
+      <ImageView fitHeight="${rootPane.height}" fitWidth="${rootPane.width}" pickOnBounds="true" preserveRatio="false">
+         <image>
+            <Image url="@../images/Screen-2.png" />
+         </image>
+      </ImageView>
+      <Region maxHeight="Infinity" maxWidth="Infinity" style="-fx-background-color: rgba(0,0,0,0.46);" StackPane.alignment="CENTER" />
+      <VBox alignment="CENTER" pickOnBounds="false" spacing="0.0" StackPane.alignment="CENTER">
+         <children>
+            <ImageView fitHeight="300.0" fitWidth="620.0" mouseTransparent="true" pickOnBounds="true" preserveRatio="true" viewOrder="-1.0" translateY="-56.0">
+               <image>
+                  <Image url="@../images/AnyBlocks design.png" />
+               </image>
+            </ImageView>
+            <VBox alignment="TOP_CENTER" maxWidth="500.0" minWidth="320.0" pickOnBounds="false" prefWidth="500.0" styleClass="mainmenu-panel" translateY="-100.0">
+               <children>
+                  <Label maxWidth="Infinity" styleClass="mainmenu-title" text="Main Menu" />
+                  <Button mnemonicParsing="false" onAction="#createGameClicked" prefWidth="220.0" styleClass="mainmenu-create-btn" text="➕ Create Game" />
+                  <Button mnemonicParsing="false" onAction="#joinGameClicked" prefWidth="220.0" styleClass="mainmenu-join-btn" text="🎮 Join Game" />
+                  <VBox prefHeight="206.0" prefWidth="500.0" styleClass="mainmenu-topplayers-wrap">
+                     <children>
+                        <HBox alignment="CENTER" prefHeight="36.0" prefWidth="500.0" spacing="10.0" styleClass="mainmenu-topplayers-title-row">
+                           <children>
+                              <Region prefHeight="1.0" prefWidth="92.0" styleClass="mainmenu-topplayers-title-line" />
+                              <Label styleClass="mainmenu-topplayers-title" text="Top Players" />
+                              <Region prefHeight="1.0" prefWidth="92.0" styleClass="mainmenu-topplayers-title-line" />
+                           </children>
+                        </HBox>
+                        <Region prefHeight="1.0" prefWidth="352.0" styleClass="mainmenu-topplayers-title-divider" />
+                        <VBox prefHeight="170.0" prefWidth="500.0" styleClass="mainmenu-topplayers-card">
+                           <children>
+                              <HBox alignment="CENTER_LEFT" prefHeight="38.0" prefWidth="500.0" spacing="0.0" styleClass="mainmenu-topplayers-row mainmenu-topplayers-row-top3 mainmenu-topplayers-divider">
+                                 <children>
+                                    <StackPane alignment="CENTER" styleClass="mainmenu-topplayers-col-rank">
+                                       <children>
+                                          <ImageView fitHeight="38.0" fitWidth="42.0" pickOnBounds="true" preserveRatio="true" styleClass="mainmenu-topplayers-medal mainmenu-topplayers-medal-top3">
+                                             <image>
+                                                <Image url="@../images/FirstPlace-logo.png" />
+                                             </image>
+                                          </ImageView>
+                                       </children>
+                                    </StackPane>
+                                    <HBox alignment="CENTER_LEFT" styleClass="mainmenu-topplayers-col-player">
+                                       <children>
+                                          <Label styleClass="mainmenu-topplayers-name" text="Alex" />
+                                       </children>
+                                    </HBox>
+                                    <HBox alignment="CENTER_RIGHT" styleClass="mainmenu-topplayers-col-score">
+                                       <children>
+                                          <Label styleClass="mainmenu-topplayers-score" text="2156" />
+                                       </children>
+                                    </HBox>
+                                 </children>
+                              </HBox>
+                              <Region prefHeight="1.0" prefWidth="500.0" styleClass="mainmenu-topplayers-separator" />
+                              <HBox alignment="CENTER_LEFT" prefHeight="38.0" prefWidth="500.0" spacing="0.0" styleClass="mainmenu-topplayers-row mainmenu-topplayers-row-top3 mainmenu-topplayers-divider">
+                                 <children>
+                                    <StackPane alignment="CENTER" styleClass="mainmenu-topplayers-col-rank">
+                                       <children>
+                                          <ImageView fitHeight="38.0" fitWidth="42.0" pickOnBounds="true" preserveRatio="true" styleClass="mainmenu-topplayers-medal mainmenu-topplayers-medal-top3">
+                                             <image>
+                                                <Image url="@../images/SecondPlace-logo.png" />
+                                             </image>
+                                          </ImageView>
+                                       </children>
+                                    </StackPane>
+                                    <HBox alignment="CENTER_LEFT" styleClass="mainmenu-topplayers-col-player">
+                                       <children>
+                                          <Label styleClass="mainmenu-topplayers-name" text="Lena" />
+                                       </children>
+                                    </HBox>
+                                    <HBox alignment="CENTER_RIGHT" styleClass="mainmenu-topplayers-col-score">
+                                       <children>
+                                          <Label styleClass="mainmenu-topplayers-score" text="1940" />
+                                       </children>
+                                    </HBox>
+                                 </children>
+                              </HBox>
+                              <Region prefHeight="1.0" prefWidth="500.0" styleClass="mainmenu-topplayers-separator" />
+                              <HBox alignment="CENTER_LEFT" prefHeight="38.0" prefWidth="500.0" spacing="0.0" styleClass="mainmenu-topplayers-row mainmenu-topplayers-row-top3 mainmenu-topplayers-divider">
+                                 <children>
+                                    <StackPane alignment="CENTER" styleClass="mainmenu-topplayers-col-rank">
+                                       <children>
+                                          <ImageView fitHeight="38.0" fitWidth="42.0" pickOnBounds="true" preserveRatio="true" styleClass="mainmenu-topplayers-medal mainmenu-topplayers-medal-top3">
+                                             <image>
+                                                <Image url="@../images/ThirdPlace-logo.png" />
+                                             </image>
+                                          </ImageView>
+                                       </children>
+                                    </StackPane>
+                                    <HBox alignment="CENTER_LEFT" styleClass="mainmenu-topplayers-col-player">
+                                       <children>
+                                          <Label styleClass="mainmenu-topplayers-name" text="Kevin" />
+                                       </children>
+                                    </HBox>
+                                    <HBox alignment="CENTER_RIGHT" styleClass="mainmenu-topplayers-col-score">
+                                       <children>
+                                          <Label styleClass="mainmenu-topplayers-score" text="1835" />
+                                       </children>
+                                    </HBox>
+                                 </children>
+                              </HBox>
+                              <Region prefHeight="1.0" prefWidth="500.0" styleClass="mainmenu-topplayers-separator" />
+                              <HBox alignment="CENTER_LEFT" prefHeight="38.0" prefWidth="500.0" spacing="0.0" styleClass="mainmenu-topplayers-row mainmenu-topplayers-row-fourth mainmenu-topplayers-row-last">
+                                 <children>
+                                    <StackPane alignment="CENTER" styleClass="mainmenu-topplayers-col-rank">
+                                       <children>
+                                          <Label styleClass="mainmenu-topplayers-rank-neutral" text="4." />
+                                       </children>
+                                    </StackPane>
+                                    <HBox alignment="CENTER_LEFT" styleClass="mainmenu-topplayers-col-player">
+                                       <children>
+                                          <Label styleClass="mainmenu-topplayers-name-neutral" text="Spieler 2344" />
+                                       </children>
+                                    </HBox>
+                                    <HBox alignment="CENTER_RIGHT" styleClass="mainmenu-topplayers-col-score">
+                                       <children>
+                                          <Label styleClass="mainmenu-topplayers-score-neutral" text="1700" />
+                                       </children>
+                                    </HBox>
+                                 </children>
+                              </HBox>
+                           </children>
+                        </VBox>
+                     </children>
+                  </VBox>
+                  <VBox alignment="BOTTOM_CENTER" prefHeight="48.0" prefWidth="500.0">
+                     <children>
+                        <Button mnemonicParsing="false" onAction="#LogOutclicked" prefWidth="220.0" styleClass="mainmenu-danger-btn" text="↪ LogOut" />
+                     </children>
+                  </VBox>
+               </children>
+            </VBox>
+         </children>
+      </VBox>
+      <HBox alignment="CENTER" maxHeight="40.0" maxWidth="40.0" minHeight="40.0" minWidth="40.0" pickOnBounds="false" prefHeight="40.0" prefWidth="40.0" translateX="-18.0" translateY="18.0" StackPane.alignment="TOP_RIGHT">
+         <children>
+            <Button mnemonicParsing="false" onAction="#settingsClicked" prefHeight="40.0" prefWidth="40.0" styleClass="mainmenu-settings-btn" text="⚙" />
+         </children>
+      </HBox>
+      <AnchorPane maxHeight="126.0" maxWidth="150.0" minHeight="126.0" minWidth="150.0" pickOnBounds="false" prefHeight="126.0" prefWidth="150.0" style="-fx-background-color: transparent;" translateX="18.0" translateY="-18.0" StackPane.alignment="BOTTOM_LEFT">
+         <children>
+            <Button layoutX="21.0" layoutY="86.0" mnemonicParsing="false" onAction="#ProfileClicked" prefWidth="108.0" styleClass="mainmenu-side-btn" text="👤 Profile" />
+            <ImageView fitHeight="122.0" fitWidth="180.0" layoutX="5.0" layoutY="-30.0" mouseTransparent="true" pickOnBounds="false" preserveRatio="true">
+               <image>
+                  <Image url="@../images/Ring.png" />
+               </image>
+            </ImageView>
+            <Label alignment="CENTER" layoutX="45.0" layoutY="10.0" prefHeight="47.0" prefWidth="50.0" styleClass="mainmenu-help-icon" text="?" />
+         </children>
+      </AnchorPane>
+   </children>
+</StackPane>

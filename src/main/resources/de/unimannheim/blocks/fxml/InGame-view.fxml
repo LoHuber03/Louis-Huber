@@ -1,0 +1,250 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<StackPane fx:id="rootPane" maxHeight="Infinity" maxWidth="Infinity" prefHeight="600.0" prefWidth="800.0" styleClass="login-root" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="de.unimannheim.blocks.controller.InGameController">
+   <children>
+      <ImageView fitHeight="${rootPane.height}" fitWidth="${rootPane.width}" pickOnBounds="true" preserveRatio="false">
+         <image>
+            <Image url="@../images/InGame-Background.png" />
+         </image>
+      </ImageView>
+      <Region maxHeight="Infinity" maxWidth="Infinity" styleClass="ingame-overlay" StackPane.alignment="CENTER" />
+
+      <AnchorPane prefHeight="${rootPane.height}" prefWidth="${rootPane.width}" StackPane.alignment="CENTER">
+         <children>
+            <Button mnemonicParsing="false" prefHeight="38.0" prefWidth="44.0" styleClass="ingame-exit-btn" text="🚪" AnchorPane.leftAnchor="18.0" AnchorPane.topAnchor="16.0" />
+            <StackPane AnchorPane.bottomAnchor="24.0" AnchorPane.leftAnchor="200.0" AnchorPane.rightAnchor="300.0" AnchorPane.topAnchor="24.0">
+               <children>
+                  <VBox alignment="TOP_CENTER" maxWidth="860.0" prefWidth="${rootPane.width * 0.56}" spacing="10.0">
+                     <children>
+                        <ImageView fitHeight="68.0" fitWidth="250.0" mouseTransparent="true" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../images/AnyBlocks%20design.png" />
+                           </image>
+                        </ImageView>
+                        <Label styleClass="ingame-turn-title" text="Round 1 " />
+                        <VBox maxHeight="Infinity" maxWidth="Infinity" prefHeight="${rootPane.height * 0.62}" spacing="10.0" styleClass="ingame-board-wrap" VBox.vgrow="ALWAYS">
+                           <children>
+                              <HBox alignment="CENTER_LEFT" maxWidth="Infinity" />
+                              <StackPane maxHeight="Infinity" maxWidth="Infinity" VBox.vgrow="ALWAYS">
+                                 <children>
+                                    <GridPane fx:id="gameBoard" gridLinesVisible="true" maxHeight="Infinity" maxWidth="Infinity" styleClass="ingame-board-grid" VBox.vgrow="ALWAYS">
+                                       <columnConstraints>
+                                          <ColumnConstraints hgrow="SOMETIMES" percentWidth="5.0" />
+                                          <ColumnConstraints hgrow="SOMETIMES" percentWidth="5.0" />
+                                          <ColumnConstraints hgrow="SOMETIMES" percentWidth="5.0" />
+                                          <ColumnConstraints hgrow="SOMETIMES" percentWidth="5.0" />
+                                          <ColumnConstraints hgrow="SOMETIMES" percentWidth="5.0" />
+                                          <ColumnConstraints hgrow="SOMETIMES" percentWidth="5.0" />
+                                          <ColumnConstraints hgrow="SOMETIMES" percentWidth="5.0" />
+                                          <ColumnConstraints hgrow="SOMETIMES" percentWidth="5.0" />
+                                          <ColumnConstraints hgrow="SOMETIMES" percentWidth="5.0" />
+                                          <ColumnConstraints hgrow="SOMETIMES" percentWidth="5.0" />
+                                          <ColumnConstraints hgrow="SOMETIMES" percentWidth="5.0" />
+                                          <ColumnConstraints hgrow="SOMETIMES" percentWidth="5.0" />
+                                          <ColumnConstraints hgrow="SOMETIMES" percentWidth="5.0" />
+                                          <ColumnConstraints hgrow="SOMETIMES" percentWidth="5.0" />
+                                          <ColumnConstraints hgrow="SOMETIMES" percentWidth="5.0" />
+                                          <ColumnConstraints hgrow="SOMETIMES" percentWidth="5.0" />
+                                          <ColumnConstraints hgrow="SOMETIMES" percentWidth="5.0" />
+                                          <ColumnConstraints hgrow="SOMETIMES" percentWidth="5.0" />
+                                          <ColumnConstraints hgrow="SOMETIMES" percentWidth="5.0" />
+                                          <ColumnConstraints hgrow="SOMETIMES" percentWidth="5.0" />
+                                       </columnConstraints>
+                                       <rowConstraints>
+                                          <RowConstraints percentHeight="5.0" vgrow="SOMETIMES" />
+                                          <RowConstraints percentHeight="5.0" vgrow="SOMETIMES" />
+                                          <RowConstraints percentHeight="5.0" vgrow="SOMETIMES" />
+                                          <RowConstraints percentHeight="5.0" vgrow="SOMETIMES" />
+                                          <RowConstraints percentHeight="5.0" vgrow="SOMETIMES" />
+                                          <RowConstraints percentHeight="5.0" vgrow="SOMETIMES" />
+                                          <RowConstraints percentHeight="5.0" vgrow="SOMETIMES" />
+                                          <RowConstraints percentHeight="5.0" vgrow="SOMETIMES" />
+                                          <RowConstraints percentHeight="5.0" vgrow="SOMETIMES" />
+                                          <RowConstraints percentHeight="5.0" vgrow="SOMETIMES" />
+                                          <RowConstraints percentHeight="5.0" vgrow="SOMETIMES" />
+                                          <RowConstraints percentHeight="5.0" vgrow="SOMETIMES" />
+                                          <RowConstraints percentHeight="5.0" vgrow="SOMETIMES" />
+                                          <RowConstraints percentHeight="5.0" vgrow="SOMETIMES" />
+                                          <RowConstraints percentHeight="5.0" vgrow="SOMETIMES" />
+                                          <RowConstraints percentHeight="5.0" vgrow="SOMETIMES" />
+                                          <RowConstraints percentHeight="5.0" vgrow="SOMETIMES" />
+                                          <RowConstraints percentHeight="5.0" vgrow="SOMETIMES" />
+                                          <RowConstraints percentHeight="5.0" vgrow="SOMETIMES" />
+                                          <RowConstraints percentHeight="5.0" vgrow="SOMETIMES" />
+                                       </rowConstraints>
+                                    </GridPane>
+                                 </children>
+                              </StackPane>
+                           </children>
+                        </VBox>
+                        <HBox alignment="CENTER_LEFT" maxWidth="Infinity" spacing="10.0">
+                           <children>
+                              <VBox alignment="TOP_CENTER" prefHeight="90.0" prefWidth="118.0" spacing="8.0" styleClass="ingame-actions-panel">
+                                 <children>
+                                    <Button mnemonicParsing="false" prefWidth="96.0" styleClass="ingame-action-btn" text="Rotate" />
+                                    <Button mnemonicParsing="false" prefWidth="96.0" styleClass="ingame-action-primary-btn" text="Place" />
+                                 </children>
+                              </VBox>
+                              <HBox alignment="CENTER" maxWidth="Infinity" prefHeight="86.0" spacing="8.0" styleClass="ingame-tray-wrap" HBox.hgrow="ALWAYS">
+                                 <children>
+                                    <ScrollPane fitToHeight="true" fitToWidth="true" hbarPolicy="ALWAYS" maxWidth="Infinity" prefHeight="66.0" styleClass="ingame-tray-scroll" vbarPolicy="NEVER" HBox.hgrow="ALWAYS">
+                                       <content>
+                                          <HBox alignment="CENTER_LEFT" maxWidth="Infinity" prefHeight="64.0" spacing="16.0">
+                                             <children>
+                                                <ImageView fitHeight="56.0" fitWidth="95.0" pickOnBounds="true" preserveRatio="true">
+                                                   <image>
+                                                      <Image url="@../images/4erzickzack-Block.png" />
+                                                   </image>
+                                                </ImageView>
+                                                <ImageView fitHeight="56.0" fitWidth="95.0" pickOnBounds="true" preserveRatio="true">
+                                                   <image>
+                                                      <Image url="@../images/4er-Block.png" />
+                                                   </image>
+                                                </ImageView>
+                                                <ImageView fitHeight="56.0" fitWidth="95.0" pickOnBounds="true" preserveRatio="true">
+                                                   <image>
+                                                      <Image url="@../images/4erL-Block.png" />
+                                                   </image>
+                                                </ImageView>
+                                                <ImageView fitHeight="56.0" fitWidth="95.0" pickOnBounds="true" preserveRatio="true">
+                                                   <image>
+                                                      <Image url="@../images/4erX-Block.png" />
+                                                   </image>
+                                                </ImageView>
+                                                <ImageView fitHeight="56.0" fitWidth="95.0" pickOnBounds="true" preserveRatio="true">
+                                                   <image>
+                                                      <Image url="@../images/4erzickzack-Block.png" />
+                                                   </image>
+                                                </ImageView>
+                                             </children>
+                                          </HBox>
+                                       </content>
+                                    </ScrollPane>
+                                 </children>
+                              </HBox>
+                           </children>
+                        </HBox>
+                     </children>
+                  </VBox>
+               </children>
+            </StackPane>
+
+            <VBox alignment="TOP_LEFT" prefHeight="884.0" prefWidth="252.0" spacing="10.0" AnchorPane.bottomAnchor="30.0" AnchorPane.rightAnchor="22.0" AnchorPane.topAnchor="110.0">
+               <children>
+                  <VBox alignment="TOP_LEFT" maxWidth="Infinity" prefHeight="304.0" prefWidth="236.0" spacing="8.0" styleClass="ingame-chat-panel" VBox.vgrow="ALWAYS">
+                     <children>
+                        <Label styleClass="gamelobby-section-title" text="Game Chat" />
+                        <TextArea editable="false" maxWidth="Infinity" prefHeight="188.0" prefWidth="220.0" styleClass="ingame-chat-area" text="20:26 Louis: Nice move!&#10;20:26 Safa: Thanks&#10;20:27 Anna: My turn" wrapText="true" VBox.vgrow="ALWAYS" />
+                        <HBox alignment="CENTER_LEFT" spacing="6.0" styleClass="gamelobby-chat-input-row">
+                           <children>
+                              <TextField prefWidth="184.0" promptText="Message..." styleClass="gamelobby-chat-input" HBox.hgrow="ALWAYS" />
+                              <Button mnemonicParsing="false" prefWidth="36.0" styleClass="gamelobby-chat-send-btn" text="&gt;" />
+                           </children>
+                        </HBox>
+                     </children>
+                  </VBox>
+                  <HBox alignment="CENTER_LEFT" prefHeight="133.0" prefWidth="252.0" spacing="8.0" styleClass="ingame-tip-box">
+                     <children>
+                        <ImageView fitHeight="42.0" fitWidth="42.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../images/Danger.png" />
+                           </image>
+                        </ImageView>
+                        <Label prefWidth="170.0" styleClass="ingame-tip-text" text="Touch your color on corners" textAlignment="CENTER" wrapText="true" />
+                     </children>
+                  </HBox>
+               </children>
+            </VBox>
+            <VBox layoutX="14.0" layoutY="224.0" prefHeight="519.0" prefWidth="368.0" spacing="26.0" styleClass="ingame-side-avatars">
+               <children>
+      
+                  <HBox alignment="CENTER_LEFT" prefHeight="68.0" prefWidth="220.0" spacing="8.0" styleClass="ingame-player-chip ingame-player-chip-side">
+                     <children>
+                        <ImageView fitHeight="52.0" fitWidth="52.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../images/Ring.png" />
+                           </image>
+                        </ImageView>
+                        <Label styleClass="ingame-player-name" text="Maya" />
+                        <ImageView fitHeight="18.0" fitWidth="18.0" pickOnBounds="true" preserveRatio="true" styleClass="ingame-player-symbol">
+                           <image>
+                              <Image url="@../images/YellowSymbole.png" />
+                           </image>
+                        </ImageView>
+                        <Label styleClass="ingame-player-score" text="88" />
+                     </children>
+                  </HBox>
+      
+                  <HBox alignment="CENTER_LEFT" prefHeight="68.0" prefWidth="220.0" spacing="8.0" styleClass="ingame-player-chip ingame-player-chip-side">
+                     <children>
+                        <ImageView fitHeight="52.0" fitWidth="52.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../images/Ring.png" />
+                           </image>
+                        </ImageView>
+                        <Label styleClass="ingame-player-name" text="Anna" />
+                        <ImageView fitHeight="18.0" fitWidth="18.0" pickOnBounds="true" preserveRatio="true" styleClass="ingame-player-symbol">
+                           <image>
+                              <Image url="@../images/GreenSymbole.png" />
+                           </image>
+                        </ImageView>
+                        <Label styleClass="ingame-player-score" text="100" />
+                     </children>
+                  </HBox>
+      
+                  <HBox alignment="CENTER_LEFT" prefHeight="68.0" prefWidth="220.0" spacing="8.0" styleClass="ingame-player-chip ingame-player-chip-side ingame-player-chip-active">
+                     <children>
+                        <ImageView fitHeight="52.0" fitWidth="52.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../images/Ring.png" />
+                           </image>
+                        </ImageView>
+                        <Label styleClass="ingame-player-name" text="Louis" />
+                        <ImageView fitHeight="18.0" fitWidth="18.0" pickOnBounds="true" preserveRatio="true" styleClass="ingame-player-symbol">
+                           <image>
+                              <Image url="@../images/BlueSymbole.png" />
+                           </image>
+                        </ImageView>
+                        <Label styleClass="ingame-player-score" text="120" />
+                        <Region maxHeight="12.0" maxWidth="12.0" minHeight="12.0" minWidth="12.0" prefHeight="12.0" prefWidth="12.0" styleClass="ingame-player-dot" />
+                     </children>
+                  </HBox>
+      
+                  <HBox alignment="CENTER_LEFT" prefHeight="68.0" prefWidth="220.0" spacing="8.0" styleClass="ingame-player-chip ingame-player-chip-side">
+                     <children>
+                        <ImageView fitHeight="52.0" fitWidth="52.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../images/Ring.png" />
+                           </image>
+                        </ImageView>
+                        <Label styleClass="ingame-player-name" text="Safa" />
+                        <ImageView fitHeight="18.0" fitWidth="18.0" pickOnBounds="true" preserveRatio="true" styleClass="ingame-player-symbol">
+                           <image>
+                              <Image url="@../images/RedSymbole.png" />
+                           </image>
+                        </ImageView>
+                        <Label styleClass="ingame-player-score" text="95" />
+                     </children>
+                  </HBox>
+               </children>
+            </VBox>
+         </children>
+      </AnchorPane>
+   </children>
+</StackPane>
